@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24292f"/>
+      <stop offset="1" stop-color="#3b434c"/>
+    </linearGradient>
+    <linearGradient id="arrow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ee787"/>
+      <stop offset="1" stop-color="#2ea043"/>
+    </linearGradient>
+  </defs>
+  <!-- خلفية مستديرة -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <!-- فرع git -->
+  <g stroke="#e6edf3" stroke-width="7" fill="none" stroke-linecap="round">
+    <path d="M 40 34 v 22 a 14 14 0 0 0 14 14 h 8"/>
+    <path d="M 40 34 v 22 a 14 14 0 0 0 14 14" opacity="0"/>
+    <path d="M 88 46 v 12 a 14 14 0 0 1 -14 14 h -12"/>
+  </g>
+  <g fill="#e6edf3">
+    <circle cx="40" cy="30" r="9"/>
+    <circle cx="88" cy="42" r="9"/>
+    <circle cx="62" cy="72" r="9"/>
+  </g>
+  <!-- سهم التنزيل -->
+  <g fill="url(#arrow)" stroke="#0b1f10" stroke-width="2">
+    <path d="M 64 84 v 22"/>
+    <polygon points="64,118 50,100 78,100"/>
+    <rect x="58" y="82" width="12" height="20" rx="2"/>
+  </g>
+</svg>
