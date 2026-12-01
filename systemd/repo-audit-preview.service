@@ -1,0 +1,8 @@
+[Unit]
+Description=Audit Git repositories and preview clean sync
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /home/xorthomson/02_Projects/GitHub/repo_control_center.py --root /home/xorthomson/02_Projects/GitHub --action audit
+ExecStart=/usr/bin/python3 /home/xorthomson/02_Projects/GitHub/repo_control_center.py --root /home/xorthomson/02_Projects/GitHub --action extract-clean
+ExecStart=/usr/bin/python3 /home/xorthomson/02_Projects/GitHub/repo_control_center.py --root /home/xorthomson/02_Projects/GitHub --action dry-run-sync
