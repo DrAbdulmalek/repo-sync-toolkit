@@ -1,0 +1,20 @@
+name: conventions
+
+on:
+  push:
+    branches: [main]
+    paths: ["conventions_checker.py", "tests/test_conventions_checker.py"]
+  pull_request:
+    paths: ["conventions_checker.py", "tests/test_conventions_checker.py"]
+  workflow_dispatch:
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pytest
+      - run: pytest tests/ -q

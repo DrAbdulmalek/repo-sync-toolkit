@@ -36,6 +36,22 @@ chmod +x github-sync.sh token-manager.py sync-scripts/*.sh config/lib-common.sh
 ./github-sync.sh
 ```
 
+## Conventions Checker | مدقق اتفاقيات المحفظة
+
+Audits every repository in the portfolio against the proven repo conventions
+(tests, Keep-a-Changelog, CI, **version sync** between setup.py/pyproject and
+`__version__`, SECURITY, secret gate) — local mode via `config/repos.txt`,
+remote mode via the GitHub API. Exit code 1 on any FAIL, suitable as a gate
+before batch sync runs.
+
+يدقق كل مستودع في المحفظة على الاتفاقات المثبتة (الاختبارات، سجل التغييرات،
+CI، **تزامن الإصدار**، الأمان، بوابة الأسرار) — المنهجية:
+[`docs/CONVENTIONS_RUNBOOK.md`](docs/CONVENTIONS_RUNBOOK.md)
+
+```bash
+python conventions_checker.py --config config/repos.txt --json audit.json
+```
+
 ## Token Manager
 
 Securely manage API tokens without storing them in the repository:
