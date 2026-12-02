@@ -149,11 +149,11 @@
     },
     {
       "name": "sumatrapdf",
-      "repo_slug": "DrAbdulmalek/sumatrapdf",
+      "repo_slug": "sumatrapdfreader/sumatrapdf",
       "license": "GPL-3.0",
       "consumption": "cli",
       "verify_before_integration": false,
-      "note": "GPL-3.0: never a dependency. Isolated local tool per ecosystem map (side tool outside the system) — invoke as a standalone CLI exchanging files only. Upstream: Martin Pid/SumatraPDF."
+      "note": "GPL-3.0: never a dependency. Approved only as a standalone CLI exchanging files. License verification targets the canonical upstream repository sumatrapdfreader/sumatrapdf; DrAbdulmalek/sumatrapdf is a separate account-owned mirror (GitHub API reports fork=false), not the upstream authority."
     }
   ],
   "notes": [
