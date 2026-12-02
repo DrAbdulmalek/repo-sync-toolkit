@@ -1,6 +1,7 @@
 name: License Audit Selftest
 
 on:
+  workflow_dispatch:
   pull_request:
     paths:
       - "license_audit.py"
