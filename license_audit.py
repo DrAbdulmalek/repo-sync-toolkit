@@ -742,10 +742,19 @@ def collect_rows(
     for record in records:
         rows.append(evaluate_record(record, policy, owner))
 
-    # Watchlist sweep: verify each upstream slug that is configured.
+    # Watchlist sweep: verify external upstreams. Account-owned slugs were
+    # already fetched and classified above (including explicit local CLI
+    # exceptions), so do not add a duplicate row for them.
+    owner_slugs = {
+        str(record.get("full_name") or "").casefold()
+        for record in records
+        if record.get("full_name")
+    }
     for entry in policy.watchlist:
         if not entry.repo_slug:
             rows.append(evaluate_watchlist_entry(entry, None, policy))
+            continue
+        if entry.repo_slug.casefold() in owner_slugs:
             continue
         record, err = fetch_repo(entry.repo_slug, token)
         if err:
