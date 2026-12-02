@@ -159,6 +159,15 @@ class LicensePolicy:
         self.watchlist_by_name: dict[str, WatchlistEntry] = {
             e.name.casefold(): e for e in self.watchlist
         }
+        # Match fetched repositories by their full owner/name slug, never by
+        # basename alone. A first-party repo named like an external tool must
+        # not inherit that tool's license exception accidentally.
+        slugs = [e.repo_slug.casefold() for e in self.watchlist if e.repo_slug]
+        if len(slugs) != len(set(slugs)):
+            raise ValueError("third_party_watchlist contains duplicate repo_slug values")
+        self.watchlist_by_repo_slug: dict[str, WatchlistEntry] = {
+            e.repo_slug.casefold(): e for e in self.watchlist if e.repo_slug
+        }
 
 
 def load_policy(path: Path) -> LicensePolicy:
@@ -487,9 +496,10 @@ def _base_row(record: Optional[dict[str, Any]], fallback_repo: str, category: st
 
 
 def evaluate_record(record: dict[str, Any], policy: LicensePolicy, audit_owner: str) -> dict[str, Any]:
-    """Classify one fetched repo record into an audit row."""
+    """Classify a repository; watchlist exceptions require an exact full slug."""
     name = record.get("name") or record.get("repo") or "unknown"
-    entry = policy.watchlist_by_name.get(name.casefold())
+    full_name = record.get("full_name") or record.get("repo") or ""
+    entry = policy.watchlist_by_repo_slug.get(str(full_name).casefold())
     if entry is not None:
         category = "watchlist"
         findings = classify_watchlist(entry, record, policy)
@@ -920,6 +930,38 @@ def run_selftest() -> int:
     expect("GPL-3.0-only normalized to forbidden_as_dependency",
            license_class("GPL-3.0-only", policy), CLASS_FORBIDDEN_DEP)
     expect("MIT classified allowed", license_class("MIT", policy), CLASS_ALLOWED)
+
+    # A watchlist exception must match the exact repository slug. Basename
+    # collisions must not let an unrelated first-party repository bypass MIT.
+    collision_data = dict(SELFTEST_POLICY)
+    collision_data["third_party_watchlist"] = [{
+        "name": "PaddleOCR",
+        "repo_slug": "PaddlePaddle/PaddleOCR",
+        "license": "Apache-2.0",
+        "consumption": "library",
+    }]
+    collision_policy = LicensePolicy(collision_data, source="<selftest-slug-collision>")
+    same_basename = _selftest_record("PaddleOCR", "GPL-3.0", owner="DrAbdulmalek")
+    same_basename_row = evaluate_record(same_basename, collision_policy, "DrAbdulmalek")
+    expect("watchlist basename collision stays first-party",
+           same_basename_row["category"], "first-party")
+    expect("watchlist basename collision cannot bypass forbidden-license rule",
+           same_basename_row["status"], "violation")
+
+    local_tool_data = dict(SELFTEST_POLICY)
+    local_tool_data["third_party_watchlist"] = [{
+        "name": "SumatraPDF local isolated CLI",
+        "repo_slug": "DrAbdulmalek/sumatrapdf",
+        "license": "GPL-3.0",
+        "consumption": "cli",
+    }]
+    local_tool_policy = LicensePolicy(local_tool_data, source="<selftest-local-cli>")
+    local_tool = _selftest_record("sumatrapdf", "GPL-3.0", owner="DrAbdulmalek")
+    local_tool_row = evaluate_record(local_tool, local_tool_policy, "DrAbdulmalek")
+    expect("explicit local CLI exception matches exact slug",
+           local_tool_row["category"], "watchlist")
+    expect("explicit local CLI exception remains non-violation",
+           local_tool_row["status"], "clean")
 
     failed = [c for c in checks if not c[1]]
     for label, ok, detail in checks:
