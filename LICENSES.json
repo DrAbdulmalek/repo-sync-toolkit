@@ -146,6 +146,14 @@
       "consumption": "unassigned",
       "verify_before_integration": true,
       "note": "License unknown and upstream GitHub slug not confirmed - locate the upstream repo, verify its license, then fill both fields."
+    },
+    {
+      "name": "sumatrapdf",
+      "repo_slug": "DrAbdulmalek/sumatrapdf",
+      "license": "GPL-3.0",
+      "consumption": "cli",
+      "verify_before_integration": false,
+      "note": "GPL-3.0: never a dependency. Isolated local tool per ecosystem map (side tool outside the system) — invoke as a standalone CLI exchanging files only. Upstream: Martin Pid/SumatraPDF."
     }
   ],
   "notes": [
