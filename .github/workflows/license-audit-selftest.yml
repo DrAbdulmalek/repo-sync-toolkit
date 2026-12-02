@@ -1,0 +1,31 @@
+name: License Audit Selftest
+
+on:
+  pull_request:
+    paths:
+      - "license_audit.py"
+      - "LICENSES.json"
+      - ".github/workflows/license-audit-selftest.yml"
+  push:
+    branches: [main]
+    paths:
+      - "license_audit.py"
+      - "LICENSES.json"
+      - ".github/workflows/license-audit-selftest.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  offline-selftest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - name: Validate policy JSON
+        run: python -m json.tool LICENSES.json > /dev/null
+      - name: Run offline license-audit selftest
+        run: python license_audit.py --selftest
