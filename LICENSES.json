@@ -148,12 +148,20 @@
       "note": "License unknown and upstream GitHub slug not confirmed - locate the upstream repo, verify its license, then fill both fields."
     },
     {
-      "name": "sumatrapdf",
+      "name": "SumatraPDF upstream",
+      "repo_slug": "sumatrapdfreader/sumatrapdf",
+      "license": "GPL-3.0",
+      "consumption": "cli",
+      "verify_before_integration": false,
+      "note": "GPL-3.0: never a dependency. Canonical upstream license source. Approved only as a separate standalone CLI exchanging files; verify actual runtime isolation before use."
+    },
+    {
+      "name": "SumatraPDF local isolated CLI",
       "repo_slug": "DrAbdulmalek/sumatrapdf",
       "license": "GPL-3.0",
       "consumption": "cli",
       "verify_before_integration": false,
-      "note": "GPL-3.0: never a dependency. Isolated local tool per ecosystem map (side tool outside the system) — invoke as a standalone CLI exchanging files only. Upstream: Martin Pid/SumatraPDF."
+      "note": "Account-owned standalone CLI mirror/tool, not a first-party library. Exact-slug exception only; never import, link, or copy GPL code into first-party MIT projects. Keep this entry only while the tool remains isolated and independently executable."
     }
   ],
   "notes": [
