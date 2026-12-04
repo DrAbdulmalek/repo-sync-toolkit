@@ -1,0 +1,267 @@
+{
+  "scope": "sorted2/germany",
+  "dry_run": false,
+  "started_at": "2026-12-04 02:42:37",
+  "finished_at": "2026-12-04 02:43:05",
+  "files_in_scope": 31,
+  "indexed_keys": 48046,
+  "summary": {
+    "unique": 31,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 31
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563657219.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563657219.jpg",
+      "size_bytes": 78387,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563660108.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563660108.jpg",
+      "size_bytes": 89106,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563662811.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563662811.jpg",
+      "size_bytes": 87461,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563665472.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563665472.jpg",
+      "size_bytes": 72708,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563668078.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563668078.jpg",
+      "size_bytes": 61426,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563670786.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563670786.jpg",
+      "size_bytes": 58854,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563674171.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563674171.jpg",
+      "size_bytes": 56947,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563676925.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563676925.jpg",
+      "size_bytes": 63395,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563679621.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563679621.jpg",
+      "size_bytes": 50290,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563682178.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563682178.jpg",
+      "size_bytes": 56629,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563684666.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563684666.jpg",
+      "size_bytes": 58746,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563687192.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563687192.jpg",
+      "size_bytes": 58705,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563689681.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563689681.jpg",
+      "size_bytes": 44509,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563692125.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563692125.jpg",
+      "size_bytes": 67640,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563694428.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563694428.jpg",
+      "size_bytes": 61686,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563696786.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563696786.jpg",
+      "size_bytes": 67080,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563699213.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563699213.jpg",
+      "size_bytes": 60337,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563701587.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563701587.jpg",
+      "size_bytes": 60396,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563704142.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563704142.jpg",
+      "size_bytes": 61616,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563706674.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563706674.jpg",
+      "size_bytes": 64804,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563709130.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563709130.jpg",
+      "size_bytes": 57942,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563711650.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563711650.jpg",
+      "size_bytes": 56598,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563714247.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563714247.jpg",
+      "size_bytes": 57917,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563716746.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563716746.jpg",
+      "size_bytes": 71459,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563719712.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563719712.jpg",
+      "size_bytes": 63414,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563722193.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563722193.jpg",
+      "size_bytes": 55845,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563724612.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563724612.jpg",
+      "size_bytes": 69790,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563727052.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563727052.jpg",
+      "size_bytes": 78905,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/FB_IMG_1568563729545.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/FB_IMG_1568563729545.jpg",
+      "size_bytes": 58778,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/Hören B1 معدل 25.09.2023.pdf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/Hören B1 معدل 25.09.2023.pdf",
+      "size_bytes": 6299256,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/germany/Lesen B1 معدل 25.09.2023 (1).pdf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/germany/Lesen B1 معدل 25.09.2023 (1).pdf",
+      "size_bytes": 6341181,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_024305_EXEC.csv",
+  "json_path": "",
+  "html_path": ""
+}

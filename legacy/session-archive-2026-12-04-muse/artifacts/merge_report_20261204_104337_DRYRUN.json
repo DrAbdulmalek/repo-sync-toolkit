@@ -1,0 +1,555 @@
+{
+  "scope": "sorted2/dictdata",
+  "dry_run": true,
+  "started_at": "2026-12-04 10:43:17",
+  "finished_at": "2026-12-04 10:43:37",
+  "files_in_scope": 67,
+  "indexed_keys": 48108,
+  "summary": {
+    "unique": 66,
+    "duplicates": 1,
+    "conflicts": 0,
+    "total": 67
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/03122017.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/03122017.idx_",
+      "size_bytes": 5430,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/03122017.txt_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/03122017.txt_",
+      "size_bytes": 9426,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/Arabic_Economic_Glossary.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/Arabic_Economic_Glossary.idx_",
+      "size_bytes": 688741,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/Babylon_English_Arabic.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/Babylon_English_Arabic.idx_",
+      "size_bytes": 955795,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/Bible_names__Arabic_.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/Bible_names__Arabic_.idx_",
+      "size_bytes": 42134,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/Deutsch_Arabisch.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/Deutsch_Arabisch.idx_",
+      "size_bytes": 68795,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/En-De-Langenscheidt_Expert_as_1_0/En-De-Langenscheidt_Expert_as_1_0.ann",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/En-De-Langenscheidt_Expert_as_1_0/En-De-Langenscheidt_Expert_as_1_0.ann",
+      "size_bytes": 3720,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/En-De-Langenscheidt_Expert_as_1_0/En-De-Langenscheidt_Expert_as_1_0.bmp",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/En-De-Langenscheidt_Expert_as_1_0/En-De-Langenscheidt_Expert_as_1_0.bmp",
+      "size_bytes": 980,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/En-De-Langenscheidt_Expert_as_1_0/En-De-Langenscheidt_Expert_as_1_0.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/En-De-Langenscheidt_Expert_as_1_0/En-De-Langenscheidt_Expert_as_1_0.dsl.dz",
+      "size_bytes": 8115434,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/En-De-Langenscheidt_Expert_as_1_0/En-De-Langenscheidt_Expert_as_1_0_abrv.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/En-De-Langenscheidt_Expert_as_1_0/En-De-Langenscheidt_Expert_as_1_0_abrv.dsl.dz",
+      "size_bytes": 5554,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Football_as_1_0/en-de_Football_as_1_0.ann",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Football_as_1_0/en-de_Football_as_1_0.ann",
+      "size_bytes": 784,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Football_as_1_0/en-de_Football_as_1_0.bmp",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Football_as_1_0/en-de_Football_as_1_0.bmp",
+      "size_bytes": 980,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Football_as_1_0/en-de_Football_as_1_0.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Football_as_1_0/en-de_Football_as_1_0.dsl.dz",
+      "size_bytes": 498210,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Football_as_1_0/en-de_Football_as_1_0_abrv.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Football_as_1_0/en-de_Football_as_1_0_abrv.dsl.dz",
+      "size_bytes": 792,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0.ann",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0.ann",
+      "size_bytes": 1960,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0.bmp",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0.bmp",
+      "size_bytes": 980,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0.dsl.dz",
+      "size_bytes": 1488967,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0_abrv.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0/en-de_Langenscheidt_Maschinen-Anlagenbau_as_1_0_abrv.dsl.dz",
+      "size_bytes": 1840,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Langenscheidt_Recht_as_1_0/en-de_Langenscheidt_Recht_as_1_0.ann",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Langenscheidt_Recht_as_1_0/en-de_Langenscheidt_Recht_as_1_0.ann",
+      "size_bytes": 2208,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Langenscheidt_Recht_as_1_0/en-de_Langenscheidt_Recht_as_1_0.bmp",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Langenscheidt_Recht_as_1_0/en-de_Langenscheidt_Recht_as_1_0.bmp",
+      "size_bytes": 980,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Langenscheidt_Recht_as_1_0/en-de_Langenscheidt_Recht_as_1_0.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Langenscheidt_Recht_as_1_0/en-de_Langenscheidt_Recht_as_1_0.dsl.dz",
+      "size_bytes": 505391,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Langenscheidt_Recht_as_1_0/en-de_Langenscheidt_Recht_as_1_0_abrv.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Langenscheidt_Recht_as_1_0/en-de_Langenscheidt_Recht_as_1_0_abrv.dsl.dz",
+      "size_bytes": 2165,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_LingvoMaxx_as_1_0/en-de_LingvoMaxx_as_1_0.ann",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_LingvoMaxx_as_1_0/en-de_LingvoMaxx_as_1_0.ann",
+      "size_bytes": 724,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_LingvoMaxx_as_1_0/en-de_LingvoMaxx_as_1_0.bmp",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_LingvoMaxx_as_1_0/en-de_LingvoMaxx_as_1_0.bmp",
+      "size_bytes": 980,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_LingvoMaxx_as_1_0/en-de_LingvoMaxx_as_1_0.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_LingvoMaxx_as_1_0/en-de_LingvoMaxx_as_1_0.dsl.dz",
+      "size_bytes": 1019890,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Ultralingua_as_1_0/en-de_Ultralingua_as_1_0.ann",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Ultralingua_as_1_0/en-de_Ultralingua_as_1_0.ann",
+      "size_bytes": 684,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Ultralingua_as_1_0/en-de_Ultralingua_as_1_0.bmp",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Ultralingua_as_1_0/en-de_Ultralingua_as_1_0.bmp",
+      "size_bytes": 980,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/en-de_Ultralingua_as_1_0/en-de_Ultralingua_as_1_0.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/en-de_Ultralingua_as_1_0/en-de_Ultralingua_as_1_0.dsl.dz",
+      "size_bytes": 1428203,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/eng-deu_PONS_Premium_as_1_0/eng-deu_PONS_Premium_as_1_0.ann",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/eng-deu_PONS_Premium_as_1_0/eng-deu_PONS_Premium_as_1_0.ann",
+      "size_bytes": 2130,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/eng-deu_PONS_Premium_as_1_0/eng-deu_PONS_Premium_as_1_0.bmp",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/eng-deu_PONS_Premium_as_1_0/eng-deu_PONS_Premium_as_1_0.bmp",
+      "size_bytes": 980,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/eng-deu_PONS_Premium_as_1_0/eng-deu_PONS_Premium_as_1_0.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/eng-deu_PONS_Premium_as_1_0/eng-deu_PONS_Premium_as_1_0.dsl.dz",
+      "size_bytes": 8269841,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/eng-deu_PONS_School_as_1_0/eng-deu_PONS_School_as_1_0.ann",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/eng-deu_PONS_School_as_1_0/eng-deu_PONS_School_as_1_0.ann",
+      "size_bytes": 1236,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/eng-deu_PONS_School_as_1_0/eng-deu_PONS_School_as_1_0.bmp",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/eng-deu_PONS_School_as_1_0/eng-deu_PONS_School_as_1_0.bmp",
+      "size_bytes": 980,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/En-De/eng-deu_PONS_School_as_1_0/eng-deu_PONS_School_as_1_0.dsl.dz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/En-De/eng-deu_PONS_School_as_1_0/eng-deu_PONS_School_as_1_0.dsl.dz",
+      "size_bytes": 7223431,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/English_Arabic.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/English_Arabic.idx_",
+      "size_bytes": 955795,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/HanemYara_Glossary_of_Birds.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/HanemYara_Glossary_of_Birds.idx_",
+      "size_bytes": 2329,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/Oxford Guide to British and American Culture.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/Oxford Guide to British and American Culture.idx_",
+      "size_bytes": 293379,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/Unified_Dentistry_Dictionary.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/Unified_Dentistry_Dictionary.idx_",
+      "size_bytes": 276001,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/Wadan_English-Arabic_Automotive_Glossary.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/Wadan_English-Arabic_Automotive_Glossary.idx_",
+      "size_bytes": 69368,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/Wadan_English_Arabic_Auditing_Terms.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/Wadan_English_Arabic_Auditing_Terms.idx_",
+      "size_bytes": 60971,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/Wadan_English_Arabic_Country_List.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/Wadan_English_Arabic_Country_List.idx_",
+      "size_bytes": 3748,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/__Codncise_English__rabic_Dicti.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/__Codncise_English__rabic_Dicti.idx_",
+      "size_bytes": 374860,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/colordict dicts/stardict files/dict - Copy.dict",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/colordict dicts/stardict files/dict - Copy.dict",
+      "size_bytes": 1557400,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/colordict dicts/stardict files/dict - Copy.idx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/colordict dicts/stardict files/dict - Copy.idx",
+      "size_bytes": 1533197,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/colordict dicts/stardict files/dict - Copy.ifo",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/dictdata/colordict dicts/stardict files/dict - Copy.ifo",
+      "size_bytes": 115,
+      "sha256": "931c52e40d13fedbff852054d8b6bae37becaf2e8d58c93162e099aae67bf370",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/dictdata/dict - Copy.ifo"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/colordict dicts/stardict files/dict - Copy.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/colordict dicts/stardict files/dict - Copy.txt",
+      "size_bytes": 2478639,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/com.socialnmobile.colordict_446_apkaio.com.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/com.socialnmobile.colordict_446_apkaio.com.zip",
+      "size_bytes": 14721879,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dic13112017.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dic13112017.idx_",
+      "size_bytes": 36960,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics05052017.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics05052017.idx_",
+      "size_bytes": 18675,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics05052017.txt_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics05052017.txt_",
+      "size_bytes": 35485,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics12022018.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics12022018.idx_",
+      "size_bytes": 3544,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics12022018.txt_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics12022018.txt_",
+      "size_bytes": 6042,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics18122017.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics18122017.idx_",
+      "size_bytes": 6885,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics18122017.txt_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics18122017.txt_",
+      "size_bytes": 11468,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics21122017.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics21122017.idx_",
+      "size_bytes": 2176,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics21122017.txt_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics21122017.txt_",
+      "size_bytes": 3571,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics29122017.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics29122017.idx_",
+      "size_bytes": 5292,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics29122017.txt_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics29122017.txt_",
+      "size_bytes": 8664,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics29122017_2.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics29122017_2.idx_",
+      "size_bytes": 1802,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics29122017_2.txt_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics29122017_2.txt_",
+      "size_bytes": 3262,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics_02022018.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics_02022018.idx_",
+      "size_bytes": 3200,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/dics_02022018.txt_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/dics_02022018.txt_",
+      "size_bytes": 5470,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/longman.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/longman.idx_",
+      "size_bytes": 771616,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/new 16.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/new 16.idx_",
+      "size_bytes": 6185,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/oald.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/oald.idx_",
+      "size_bytes": 597357,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/ortho_dict_09_2017.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/ortho_dict_09_2017.idx_",
+      "size_bytes": 742563,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/dictdata/orthodict_02.idx_",
+      "destination": "/run/media/xorthomson/My Passport/sorted/dictdata/orthodict_02.idx_",
+      "size_bytes": 699829,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_104337_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "sorted2/med",
+  "dry_run": true,
+  "started_at": "2026-12-04 00:03:46",
+  "finished_at": "2026-12-04 00:04:09",
+  "files_in_scope": 1,
+  "indexed_keys": 44469,
+  "summary": {
+    "unique": 1,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 1
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/med/com.visiblebody.atlas/main.138.com.visiblebody.atlas.obb",
+      "destination": "/run/media/xorthomson/My Passport/sorted/med/com.visiblebody.atlas/main.138.com.visiblebody.atlas.obb",
+      "size_bytes": 798677197,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_000409_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

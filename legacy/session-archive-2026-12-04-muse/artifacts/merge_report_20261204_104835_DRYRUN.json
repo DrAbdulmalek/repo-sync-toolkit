@@ -1,0 +1,91 @@
+{
+  "scope": "sorted2/معادن",
+  "dry_run": true,
+  "started_at": "2026-12-04 10:48:16",
+  "finished_at": "2026-12-04 10:48:35",
+  "files_in_scope": 9,
+  "indexed_keys": 48197,
+  "summary": {
+    "unique": 9,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 9
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/معادن/جرد مستودع الدبلان ابن النفيس.xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/معادن/جرد مستودع الدبلان ابن النفيس.xlsx",
+      "size_bytes": 15472,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/معادن/عروض أسعار المواد المعدنية والمستلزمات العظمية والعصبية.docx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/معادن/عروض أسعار المواد المعدنية والمستلزمات العظمية والعصبية.docx",
+      "size_bytes": 16074,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/معادن/عروض أسعار شركة ابن النفيس للتجهيزات الطبية والمعدنية.docx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/معادن/عروض أسعار شركة ابن النفيس للتجهيزات الطبية والمعدنية.docx",
+      "size_bytes": 17978,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/معادن/عروض اسعار مشفى وطني.pdf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/معادن/عروض اسعار مشفى وطني.pdf",
+      "size_bytes": 203294,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/معادن/عروض اسعار مشفى وطني.xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/معادن/عروض اسعار مشفى وطني.xlsx",
+      "size_bytes": 16904,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/معادن/عمليات حمص ابن النفيس (1).xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/معادن/عمليات حمص ابن النفيس (1).xlsx",
+      "size_bytes": 15284,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/معادن/عمليات حمص ابن النفيس (2).xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/معادن/عمليات حمص ابن النفيس (2).xlsx",
+      "size_bytes": 15284,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/معادن/عمليات حمص ابن النفيس (3).xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/معادن/عمليات حمص ابن النفيس (3).xlsx",
+      "size_bytes": 15284,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/معادن/عمليات حمص ابن النفيس.xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/معادن/عمليات حمص ابن النفيس.xlsx",
+      "size_bytes": 15284,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_104835_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

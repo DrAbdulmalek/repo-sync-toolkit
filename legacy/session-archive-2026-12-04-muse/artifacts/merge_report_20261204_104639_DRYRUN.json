@@ -1,0 +1,619 @@
+{
+  "scope": "sorted2/open_source apps",
+  "dry_run": true,
+  "started_at": "2026-12-04 10:46:20",
+  "finished_at": "2026-12-04 10:46:39",
+  "files_in_scope": 75,
+  "indexed_keys": 48197,
+  "summary": {
+    "unique": 71,
+    "duplicates": 4,
+    "conflicts": 0,
+    "total": 75
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/OCR.dpr",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/OCR.dpr",
+      "size_bytes": 225,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/OCR.dproj",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/OCR.dproj",
+      "size_bytes": 9506,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/OCR.dproj.local",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/OCR.dproj.local",
+      "size_bytes": 62,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/OCR.identcache",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/OCR.identcache",
+      "size_bytes": 124,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/OCR.res",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/OCR.res",
+      "size_bytes": 6696,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/OCR.stat",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/OCR.stat",
+      "size_bytes": 164,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/OCR_Icon.ico",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/OCR_Icon.ico",
+      "size_bytes": 4286,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/Unit1.dcu",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/Unit1.dcu",
+      "size_bytes": 90100,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/Unit1.dfm",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/Unit1.dfm",
+      "size_bytes": 5334,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/OCR Program/Unit1.pas",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/OCR Program/Unit1.pas",
+      "size_bytes": 94076,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/Ocrtest/shabake.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/Ocrtest/shabake.txt",
+      "size_bytes": 24056000,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/Persian-OCR.docx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/Persian-OCR.docx",
+      "size_bytes": 388577,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/Persian-OCR.pdf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/Persian-OCR.pdf",
+      "size_bytes": 1371739,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/Persian-OCR-master/README.md",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/Persian-OCR-master/README.md",
+      "size_bytes": 1221,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/.gitignore",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/.gitignore",
+      "size_bytes": 856,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/CHANGELOG.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/CHANGELOG.rst",
+      "size_bytes": 8378,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/LICENSE",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/LICENSE",
+      "size_bytes": 35546,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/README.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/README.rst",
+      "size_bytes": 56405,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/bin/crop.bash",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/bin/crop.bash",
+      "size_bytes": 744,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/bin/crop.bat",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/bin/crop.bat",
+      "size_bytes": 592,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/bin/pdfCropMargins.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/bin/pdfCropMargins.py",
+      "size_bytes": 814,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/doc/einstein_after_crop.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/doc/einstein_after_crop.png",
+      "size_bytes": 310905,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/doc/einstein_before_crop.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/doc/einstein_before_crop.png",
+      "size_bytes": 225683,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/doc/einstein_crop.gif",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/doc/einstein_crop.gif",
+      "size_bytes": 293992,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/doc/einstein_crop_50pct.gif",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/doc/einstein_crop_50pct.gif",
+      "size_bytes": 137728,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/doc/expanded_einstein_after_crop.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/doc/expanded_einstein_after_crop.png",
+      "size_bytes": 306116,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/doc/installing_pdftoppm_and_ghostscript.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/doc/installing_pdftoppm_and_ghostscript.rst",
+      "size_bytes": 2047,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/setup.cfg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/setup.cfg",
+      "size_bytes": 253,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/setup.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/setup.py",
+      "size_bytes": 5082,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/__init__.py",
+      "size_bytes": 282,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/__init__.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/__init__.pyc",
+      "size_bytes": 434,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/__main__.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/__main__.py",
+      "size_bytes": 262,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/calculate_bounding_boxes.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/calculate_bounding_boxes.py",
+      "size_bytes": 14035,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/directory_locator.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/directory_locator.py",
+      "size_bytes": 182,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/directory_locator.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/directory_locator.pyc",
+      "size_bytes": 177,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/external_program_calls.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/external_program_calls.py",
+      "size_bytes": 31356,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/external_program_calls.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/external_program_calls.pyc",
+      "size_bytes": 25184,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/gui.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/gui.py",
+      "size_bytes": 43947,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/main_pdfCropMargins.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/main_pdfCropMargins.py",
+      "size_bytes": 69719,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/main_pdfCropMargins.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/main_pdfCropMargins.pyc",
+      "size_bytes": 42012,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/manpage_data.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/manpage_data.py",
+      "size_bytes": 44886,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/manpage_data.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/manpage_data.pyc",
+      "size_bytes": 43312,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdfCropMargins.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdfCropMargins.py",
+      "size_bytes": 8071,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdfCropMargins.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdfCropMargins.pyc",
+      "size_bytes": 7468,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/README.alb",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/README.alb",
+      "size_bytes": 613,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/ANNOUNCE",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/ANNOUNCE",
+      "size_bytes": 1395,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/CHANGES",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/CHANGES",
+      "size_bytes": 128568,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/COPYING",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/COPYING",
+      "size_bytes": 18321,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/COPYING3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/COPYING3",
+      "size_bytes": 35821,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/INSTALL",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/INSTALL",
+      "size_bytes": 420,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/README",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/README",
+      "size_bytes": 14139,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/bin32/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/bin32/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/bin32/pdftoppm.exe",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/bin32/pdftoppm.exe",
+      "size_bytes": 1690624,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/bin64/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/bin64/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/bin64/pdftoppm.exe",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/bin64/pdftoppm.exe",
+      "size_bytes": 2090496,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdfdetach.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdfdetach.txt",
+      "size_bytes": 3404,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdffonts.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdffonts.txt",
+      "size_bytes": 4122,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdfimages.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdfimages.txt",
+      "size_bytes": 3829,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdfinfo.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdfinfo.txt",
+      "size_bytes": 3992,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftohtml.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftohtml.txt",
+      "size_bytes": 4147,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftopng.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftopng.txt",
+      "size_bytes": 3547,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftoppm.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftoppm.txt",
+      "size_bytes": 3473,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftops.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftops.txt",
+      "size_bytes": 9289,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftotext.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/pdftotext.txt",
+      "size_bytes": 6227,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/sample-xpdfrc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/sample-xpdfrc",
+      "size_bytes": 3467,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/xpdfrc.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pdftoppm_windows_local/xpdf_tools_win_4_01_01/doc/xpdfrc.txt",
+      "size_bytes": 35913,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/prettified_argparse.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/prettified_argparse.py",
+      "size_bytes": 9005,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/prettified_argparse.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/prettified_argparse.pyc",
+      "size_bytes": 9254,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pymupdf_routines.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pymupdf_routines.py",
+      "size_bytes": 11366,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pymupdf_routines.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/src/pdfCropMargins/pymupdf_routines.pyc",
+      "size_bytes": 7431,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/test/crop.bat",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/test/crop.bat",
+      "size_bytes": 268,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/test/example_calling_pdfCropMargins_from_user_python_code.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/test/example_calling_pdfCropMargins_from_user_python_code.py",
+      "size_bytes": 1744,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/open_source apps/pdfCropMargins-master/test/test_crop.bash",
+      "destination": "/run/media/xorthomson/My Passport/sorted/open_source apps/pdfCropMargins-master/test/test_crop.bash",
+      "size_bytes": 40423,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_104639_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

@@ -1,0 +1,139 @@
+{
+  "scope": "sorted2/al-quran al-kareem",
+  "dry_run": false,
+  "started_at": "2026-12-04 10:43:49",
+  "finished_at": "2026-12-04 10:44:18",
+  "files_in_scope": 15,
+  "indexed_keys": 48108,
+  "summary": {
+    "unique": 15,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 15
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/إبراهيم_014.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/إبراهيم_014.mp3",
+      "size_bytes": 31869160,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الحجر_015.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الحجر_015.mp3",
+      "size_bytes": 12543306,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الحجرات_049.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الحجرات_049.mp3",
+      "size_bytes": 12556942,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الدّخان_044.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الدّخان_044.mp3",
+      "size_bytes": 7928743,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الرعد_013.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الرعد_013.mp3",
+      "size_bytes": 31390492,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الشورى_042.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الشورى_042.mp3",
+      "size_bytes": 19972786,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الصافات_037.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الصافات_037.mp3",
+      "size_bytes": 23040090,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الطور_052.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الطور_052.mp3",
+      "size_bytes": 12296958,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الكهف_018.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/الكهف_018.mp3",
+      "size_bytes": 46819763,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/ص_038.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/ص_038.mp3",
+      "size_bytes": 17992162,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/ق_050.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/ق_050.mp3",
+      "size_bytes": 17053321,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/لقمان_031.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/لقمان_031.mp3",
+      "size_bytes": 13357011,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/محمد_047.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/محمد_047.mp3",
+      "size_bytes": 16696827,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/مريم_019.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/مريم_019.mp3",
+      "size_bytes": 35140937,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/يس_036.mp3",
+      "destination": "/run/media/xorthomson/My Passport/sorted/al-quran al-kareem/هزاع البلوشي_231/حفص عن عاصم - مرتل_231/يس_036.mp3",
+      "size_bytes": 18286311,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_104418_EXEC.csv",
+  "json_path": "",
+  "html_path": ""
+}

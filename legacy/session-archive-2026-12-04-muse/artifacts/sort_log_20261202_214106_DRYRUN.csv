@@ -1,0 +1,8 @@
+timestamp,source,destination,size_bytes,action
+2026-12-02T21:41:06.177787,/run/media/xorthomson/My Passport/bootTel.dat,/run/media/xorthomson/My Passport/_Sorted/Other_DAT/2021-04/bootTel.dat,112,DRY-RUN
+2026-12-02T21:41:06.178356,/run/media/xorthomson/My Passport/crops.db,/run/media/xorthomson/My Passport/_Sorted/Other_DB/2026-11/crops.db,0,DRY-RUN
+2026-12-02T21:41:06.178743,/run/media/xorthomson/My Passport/DuplicateCleaner.exe,/run/media/xorthomson/My Passport/_Sorted/Apps/2019-10/DuplicateCleaner.exe,15621591,DRY-RUN
+2026-12-02T21:41:06.179160,/run/media/xorthomson/My Passport/Install Discovery for Windows.exe,/run/media/xorthomson/My Passport/_Sorted/Apps/2018-04/Install Discovery for Windows.exe,583528,DRY-RUN
+2026-12-02T21:41:06.179506,/run/media/xorthomson/My Passport/انزلاق الفقرات-نبذة وتمارين.pdf,/run/media/xorthomson/My Passport/_Sorted/Documents/2024-02/انزلاق الفقرات-نبذة وتمارين.pdf,1680579,DRY-RUN
+2026-12-02T21:41:06.179915,/run/media/xorthomson/My Passport/انزلاق الفقرات-نبذة وتمارين_pages.docx,/run/media/xorthomson/My Passport/_Sorted/Documents/2025-08/انزلاق الفقرات-نبذة وتمارين_pages.docx,609002,DRY-RUN
+2026-12-02T21:41:06.180290,/run/media/xorthomson/My Passport/Install Discovery for Mac.dmg,/run/media/xorthomson/My Passport/_Sorted/Archives/2018-03/Install Discovery for Mac.dmg,668993,DRY-RUN
