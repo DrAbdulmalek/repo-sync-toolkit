@@ -1,0 +1,67 @@
+# ifm_sort_rules_v1.yaml
+# قواعد الفرز الذكي المستخلصة برمجيًا من 225 ملف أدلة دمج My Passport (جلسة muse، 2026-12-02→04)
+# الأرقام مأخوذة من 31 تقرير EXEC: 21,603 صفًا (21,235 فريدًا / 356 تكرارًا / 12 تعارضًا / 0 أخطاء)
+# ملف قابل للاستهلاك في intelli-file-manager — يكمل sort_rules.yaml الذي ولدته muse، ويثبت سياساته بالأدلة
+
+version: 1
+derived_from:
+  evidence: 225 files (43 DRYRUN pairs + 31 EXEC pairs + 75 CSV logs + progress table)
+  decision_rows: 21603
+  verified_against: "muse session transcript analysis (subset: 19255 rows / 29 folders at analysis time)"
+
+principles:
+  disk_is_judge: "القرص هو الحكم — إعادة تقييم لحظة التنفيذ لا اعتماد المعاينة القديمة"
+  no_delete: "لا حذف أبدًا — القرار ثلاثي فقط: MOVE_UNIQUE / DUPLICATE_HASH / CONFLICT_DIFF_HASH"
+  no_overwrite: "الناقل يرفض الكتابة فوق أي ملف قائم بلا استثناء"
+  traceability: "كل قرار يحمل ملاحظة بمسار التوأم الفعلي (twin_elsewhere / same_name_diff_hash)"
+
+normalization:
+  url_decode: true                     # ق6 — أسماء temp: ~5,700 من 5,945 بلا تطبيع تُصنَّف مجهولة
+  strip_trailing_underscore_after_ext: true   # أنماط mp3_ / jpg_
+  before_decision: "التطبيع يسبق كل قرار — شرط صحة التصنيف لا تجميل أسماء"
+
+decision:
+  hash_policy: on_demand               # ق2 — الهاش عند الاشتباك فقط: 368 من 21,603 (1.7%)
+  suspect_key: [name, size]            # خط الفحص الأول
+  tie_breaker: sha256                  # يحسم الاشتباك فقط
+  empty_file_fast_path: true           # ق7 — 17 ملفًا 0 بايت
+  duplicate:                           # ق3 — 356 حالة
+    action: MOVE_TO_QUARANTINE
+    destination_pattern: "_Merge_Duplicates/<original_relative_path>"
+    cross_drive_scan: true             # ق4 — التوأم العبري: 26× نحو translation، 17× tor-browser
+  conflict:                            # ق5 — 12 حالة
+    definition: same_name_diff_hash
+    resolution: keep_both_in_their_trees   # لا تسمية بديلة صامتة؛ القرين مسجل في note
+    human_gate: true                   # ت6 — 12/21,603 = 0.06% فقط تحتاج قرارًا بشريًا
+
+classification:
+  rules_file: external_yaml            # ت3 — فصل القواعد عن الكود
+  known_duplicate_patterns:            # ق8 — أصناف ثابتة من الأدلة
+    - pattern: "IMG-*(1).jpg"          # صور واتساب: 100 من 170 تكرارًا في جولة مبكرة
+      source: whatsapp_images
+    - pattern: "*.bgl"                 # قواميس: 647 من 1,038 تكرارًا في translation
+      source: dictionaries
+  project_tree_protection:             # ت5 — كشف أشجار المشاريع وعدم تفكيكها
+    markers: [".git", "node_modules", "venv", "__pycache__", "dist", "build"]
+    evidence: tor-browser system files treated as singles, tree kept intact
+  tree_preservation: true              # ق9 — translation files: 896 فريدًا بنقل يحفظ الشجرة
+
+engine:
+  permanent_index:                     # ت1 + ق11 — درس O10: 372 مفتاحًا فريدًا مرتين في تشغيل واحد
+    update_during_run: true
+    baseline_cost_replaced: "~21s per run for ~48k keys"
+  index_key_upgrade: [name, size, partial_hash_64kb]   # ت2 + ق13 — إغلاق حد v1 الموثق
+  safe_mover_binding:
+    guard: never_overwrite
+    signature_verified: false          # غير متحقق — يحتاج نسخة المشروع الحي
+  reporting:
+    dry_run_default: true              # ق10 — 43 معاينة قبل 31 تنفيذًا
+    outputs: [json, html, csv]         # ق14 — التتبعية الكاملة
+    undo_log: per_action_source_destination  # ق12
+  mismatch_note: "حالة واحدة من 16 مجلدًا انحرفت بين المعاينة والتنفيذ (كتب مصورة 184/3 → 183/4) — القرص يحكم لحظة التنفيذ"
+
+acceptance_criteria:                   # معايير قبول خطة التنفيذ (وثيقة القواعد §6)
+  phase1_permanent_index: "زمن البناء أقل من 21 ثانية على الهارد الفعلي؛ صفر تصادم مفتاح غير مبرر"
+  phase2_normalization: "ملفات temp تُصنَّف بدل مجهولة؛ أشجار المشاريع متماسكة"
+  phase3_conflict_gate: "صفر overwrite؛ كل قرار مسجل بقرينه"
+  phase4_governance: "اختبار انحدار يعيد إنتاج 21,603 صفًا مع مطابقة أماكن التوأم (خط الأساس الحالي: 19,255 صفًا في 1.93s عبر 89 اختبارًا)"
