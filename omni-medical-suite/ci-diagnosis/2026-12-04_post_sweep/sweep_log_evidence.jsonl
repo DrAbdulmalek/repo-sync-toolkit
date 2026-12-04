@@ -1,0 +1,123 @@
+{"pr": 210, "action": "start", "title": "ci: bump actions/download-artifact from 4 to 8", "head": "9c119a6", "base": "9f41d01"}
+{"pr": 210, "action": "update-stuck"}
+{"pr": 209, "action": "start", "title": "chore(deps): bump react-day-picker from 9.14.0 to 10.0.2", "head": "ad0861c", "base": "9f41d01"}
+{"pr": 210, "action": "start", "title": "ci: bump actions/download-artifact from 4 to 8", "head": "9c119a6", "base": "9f41d01"}
+{"pr": 210, "action": "checks-on-current-head", "state": "unstable"}
+{"pr": 210, "action": "merged", "sha": "b8f62bc", "msg": "Pull Request successfully merged", "title": "ci: bump actions/download-artifact from 4 to 8"}
+{"pr": 209, "action": "start", "title": "chore(deps): bump react-day-picker from 9.14.0 to 10.0.2", "head": "ad0861c", "base": "9f41d01"}
+{"pr": 209, "action": "skip-state", "state": "unknown"}
+{"pr": 211, "action": "start", "title": "P3-1 (Option A): close engine-audit gaps G1–G3 + Optional fi", "head": "139b819", "base": "8ead555"}
+{"pr": 211, "action": "skip-state", "state": "unknown"}
+{"pr": 55, "action": "start", "title": "chore(deps): bump docker/metadata-action from 5 to 6", "head": "006b06b", "base": "8ead555"}
+{"pr": 55, "action": "skip-state", "state": "unknown"}
+{"pr": 155, "action": "start", "title": "chore(deps): bump actions/setup-python from 5 to 7", "head": "5efcb65", "base": "940f51b"}
+{"pr": 155, "action": "skip-state", "state": "unknown"}
+{"pr": 156, "action": "start", "title": "chore(deps): bump actions/setup-java from 4 to 6", "head": "8cfc42d", "base": "940f51b"}
+{"pr": 156, "action": "skip-state", "state": "unknown"}
+{"pr": 157, "action": "start", "title": "chore(deps): bump actions/cache from 4 to 6", "head": "b70458f", "base": "940f51b"}
+{"pr": 157, "action": "skip-state", "state": "unknown"}
+{"pr": 84, "action": "start", "title": "chore(deps): update pydantic requirement from <2.11,>=2.0.0 ", "head": "454c6b1", "base": "0ca3ade"}
+{"pr": 84, "action": "skip-state", "state": "unknown"}
+{"pr": 81, "action": "start", "title": "chore(deps): update img2pdf requirement from >=0.4.4 to >=0.", "head": "2acdc7a", "base": "7e4f305"}
+{"pr": 81, "action": "skip-state", "state": "unknown"}
+{"pr": 102, "action": "start", "title": "fix(security): harden snapshot exporter against path/symlink", "head": "b3d1c62", "base": "d553e21"}
+{"pr": 102, "action": "skip-state", "state": "unknown"}
+{"pr": 132, "action": "start", "title": "security: HF upload OFF by default + de-identification (Wave", "head": "ce526dd", "base": "39640a6"}
+{"pr": 132, "action": "skip-state", "state": "unknown"}
+{"pr": 116, "action": "start", "title": "fix(ci): harden entrypoint validation and deployment tests", "head": "186f979", "base": "39640a6"}
+{"pr": 116, "action": "skip-state", "state": "unknown"}
+{"pr": 121, "action": "start", "title": "feat(enrichment): WHO ICD-11 Arabic medical terminology enri", "head": "1e9aada", "base": "940f51b"}
+{"pr": 121, "action": "skip-state", "state": "unknown"}
+{"pr": 134, "action": "start", "title": "docs(portfolio): OLMoCR + Xberg official verification report", "head": "24886d0", "base": "940f51b"}
+{"pr": 134, "action": "skip-state", "state": "unknown"}
+{"pr": 136, "action": "start", "title": "feat(atr): add advanced TrOCR training pipeline, batch PDF s", "head": "3cd45ac", "base": "940f51b"}
+{"pr": 136, "action": "skip-state", "state": "unknown"}
+{"pr": 143, "action": "start", "title": "docs(audit): MISTRAL_REPOSITORY_AUDIT — cross-repo OCR audit", "head": "f033f7b", "base": "940f51b"}
+{"pr": 143, "action": "skip-state", "state": "unknown"}
+{"pr": 162, "action": "start", "title": "refactor: consolidate T3/T4/F16 safely on current main", "head": "0e7aa41", "base": "0ca3ade"}
+{"pr": 162, "action": "skip-state", "state": "unknown"}
+{"pr": 163, "action": "start", "title": "fix: remove nonexistent Dependabot label", "head": "8e09b4f", "base": "940f51b"}
+{"pr": 163, "action": "skip-state", "state": "unknown"}
+{"pr": 168, "action": "start", "title": "feat(ocr): ABBYY FineReader teacher pipeline (tools/abbyy_te", "head": "07b05ea", "base": "940f51b"}
+{"pr": 168, "action": "skip-state", "state": "unknown"}
+{"pr": 184, "action": "start", "title": "[SPRINT-2/3][S2-T1/S2-T2/S3-T1] هيكل المسار الذهبي: واجهة Gr", "head": "edf6b97", "base": "940f51b"}
+{"pr": 184, "action": "skip-state", "state": "unknown"}
+{"pr": 198, "action": "start", "title": "feat(ocr): Readiris teacher pipeline (tools/readiris_teacher", "head": "48da51b", "base": "940f51b"}
+{"pr": 198, "action": "skip-state", "state": "unknown"}
+{"pr": 70, "action": "start", "title": "docs(v1.2.0): align README badges + add release notes", "head": "9260906", "base": "940f51b"}
+{"pr": 70, "action": "skip-state", "state": "unknown"}
+{"action": "sweep-done"}
+{"pr": 210, "action": "skip-already-merged"}
+{"pr": 209, "action": "start", "title": "chore(deps): bump react-day-picker from 9.14.0 to 10.0.2", "head": "ad0861c", "base": "9f41d01"}
+{"pr": 209, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 209, "action": "updated-or-current", "head": "e9dc377", "state": "blocked"}
+{"pr": 209, "action": "merged", "sha": "9a2f1b0", "msg": "Pull Request successfully merged", "title": "chore(deps): bump react-day-picker from 9.14.0 to 10.0.2"}
+{"pr": 211, "action": "start", "title": "P3-1 (Option A): close engine-audit gaps G1–G3 + Optional fi", "head": "139b819", "base": "8ead555"}
+{"pr": 211, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 211, "action": "updated-or-current", "head": "f03e882", "state": "blocked"}
+{"pr": 211, "action": "required-failed", "detail": "failed:['Unit Tests']", "head": "f03e882"}
+{"pr": 55, "action": "start", "title": "chore(deps): bump docker/metadata-action from 5 to 6", "head": "006b06b", "base": "8ead555"}
+{"pr": 55, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 55, "action": "updated-or-current", "head": "a616422", "state": "blocked"}
+{"pr": 55, "action": "merged", "sha": "c6d7b3a", "msg": "Pull Request successfully merged", "title": "chore(deps): bump docker/metadata-action from 5 to 6"}
+{"pr": 155, "action": "start", "title": "chore(deps): bump actions/setup-python from 5 to 7", "head": "5efcb65", "base": "940f51b"}
+{"pr": 155, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 155, "action": "updated-or-current", "head": "08c6aa6", "state": "blocked"}
+{"pr": 155, "action": "merged", "sha": "5eecd39", "msg": "Pull Request successfully merged", "title": "chore(deps): bump actions/setup-python from 5 to 7"}
+{"pr": 156, "action": "start", "title": "chore(deps): bump actions/setup-java from 4 to 6", "head": "8cfc42d", "base": "940f51b"}
+{"pr": 156, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 156, "action": "updated-or-current", "head": "aff0ccc", "state": "blocked"}
+{"pr": 210, "action": "skip-already-merged"}
+{"pr": 209, "action": "skip-already-merged"}
+{"pr": 211, "action": "start", "title": "P3-1 (Option A): close engine-audit gaps G1–G3 + Optional fi", "head": "f03e882", "base": "9a2f1b0"}
+{"pr": 211, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 211, "action": "updated-or-current", "head": "7435b62", "state": "blocked"}
+{"pr": 211, "action": "required-failed", "detail": "failed:['Unit Tests']", "head": "7435b62"}
+{"pr": 55, "action": "skip-already-merged"}
+{"pr": 155, "action": "skip-already-merged"}
+{"pr": 156, "action": "start", "title": "chore(deps): bump actions/setup-java from 4 to 6", "head": "aff0ccc", "base": "5eecd39"}
+{"pr": 156, "action": "checks-on-current-head", "state": "unstable"}
+{"pr": 156, "action": "merged", "sha": "f5ab7b0", "msg": "Pull Request successfully merged", "title": "chore(deps): bump actions/setup-java from 4 to 6"}
+{"pr": 157, "action": "start", "title": "chore(deps): bump actions/cache from 4 to 6", "head": "b70458f", "base": "940f51b"}
+{"pr": 157, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 157, "action": "updated-or-current", "head": "1677d58", "state": "blocked"}
+{"pr": 157, "action": "merged", "sha": "d66b32b", "msg": "Pull Request successfully merged", "title": "chore(deps): bump actions/cache from 4 to 6"}
+{"pr": 84, "action": "start", "title": "chore(deps): update pydantic requirement from <2.11,>=2.0.0 ", "head": "454c6b1", "base": "0ca3ade"}
+{"pr": 84, "action": "skip-state", "state": "dirty"}
+{"pr": 81, "action": "start", "title": "chore(deps): update img2pdf requirement from >=0.4.4 to >=0.", "head": "2acdc7a", "base": "7e4f305"}
+{"pr": 81, "action": "skip-state", "state": "dirty"}
+{"pr": 102, "action": "start", "title": "fix(security): harden snapshot exporter against path/symlink", "head": "b3d1c62", "base": "d553e21"}
+{"pr": 102, "action": "skip-state", "state": "dirty"}
+{"pr": 132, "action": "start", "title": "security: HF upload OFF by default + de-identification (Wave", "head": "ce526dd", "base": "39640a6"}
+{"pr": 132, "action": "skip-state", "state": "dirty"}
+{"pr": 116, "action": "start", "title": "fix(ci): harden entrypoint validation and deployment tests", "head": "186f979", "base": "39640a6"}
+{"pr": 116, "action": "skip-state", "state": "dirty"}
+{"pr": 121, "action": "start", "title": "feat(enrichment): WHO ICD-11 Arabic medical terminology enri", "head": "1e9aada", "base": "940f51b"}
+{"pr": 121, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 121, "action": "updated-or-current", "head": "80d0e5f", "state": "blocked"}
+{"pr": 121, "action": "merged", "sha": "300a75d", "msg": "Pull Request successfully merged", "title": "feat(enrichment): WHO ICD-11 Arabic medical terminology enri"}
+{"pr": 134, "action": "start", "title": "docs(portfolio): OLMoCR + Xberg official verification report", "head": "24886d0", "base": "940f51b"}
+{"pr": 134, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 134, "action": "updated-or-current", "head": "b3dd38b", "state": "blocked"}
+{"pr": 134, "action": "merged", "sha": "8999f5b", "msg": "Pull Request successfully merged", "title": "docs(portfolio): OLMoCR + Xberg official verification report"}
+{"pr": 136, "action": "start", "title": "feat(atr): add advanced TrOCR training pipeline, batch PDF s", "head": "3cd45ac", "base": "940f51b"}
+{"pr": 136, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 136, "action": "updated-or-current", "head": "5dfaf6d", "state": "blocked"}
+{"pr": 136, "action": "merged", "sha": "cc7e4ae", "msg": "Pull Request successfully merged", "title": "feat(atr): add advanced TrOCR training pipeline, batch PDF s"}
+{"pr": 143, "action": "start", "title": "docs(audit): MISTRAL_REPOSITORY_AUDIT — cross-repo OCR audit", "head": "f033f7b", "base": "940f51b"}
+{"pr": 143, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 143, "action": "updated-or-current", "head": "3c6c34b", "state": "blocked"}
+{"pr": 143, "action": "merged", "sha": "eb91dee", "msg": "Pull Request successfully merged", "title": "docs(audit): MISTRAL_REPOSITORY_AUDIT — cross-repo OCR audit"}
+{"pr": 162, "action": "start", "title": "refactor: consolidate T3/T4/F16 safely on current main", "head": "0e7aa41", "base": "0ca3ade"}
+{"pr": 162, "action": "skip-state", "state": "dirty"}
+{"pr": 163, "action": "start", "title": "fix: remove nonexistent Dependabot label", "head": "8e09b4f", "base": "940f51b"}
+{"pr": 163, "action": "skip-state", "state": "dirty"}
+{"pr": 168, "action": "start", "title": "feat(ocr): ABBYY FineReader teacher pipeline (tools/abbyy_te", "head": "07b05ea", "base": "940f51b"}
+{"pr": 168, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 168, "action": "updated-or-current", "head": "d624927", "state": "blocked"}
+{"pr": 168, "action": "merged", "sha": "d7e25cd", "msg": "Pull Request successfully merged", "title": "feat(ocr): ABBYY FineReader teacher pipeline (tools/abbyy_te"}
+{"pr": 184, "action": "start", "title": "[SPRINT-2/3][S2-T1/S2-T2/S3-T1] هيكل المسار الذهبي: واجهة Gr", "head": "edf6b97", "base": "940f51b"}
+{"pr": 184, "action": "update-attempt", "resp-code": "{'message': 'Updating pull request branch.', 'url': 'https://api.github.com/repos/DrAbdulmalek/omni-medical-suite/pulls/"}
+{"pr": 184, "action": "updated-or-current", "head": "5c94baf", "state": "blocked"}
+{"pr": 184, "action": "merged", "sha": "f66f711", "msg": "Pull Request successfully merged", "title": "[SPRINT-2/3][S2-T1/S2-T2/S3-T1] هيكل المسار الذهبي: واجهة Gr"}
+{"pr": 198, "action": "start", "title": "feat(ocr): Readiris teacher pipeline (tools/readiris_teacher", "head": "48da51b", "base": "940f51b"}
