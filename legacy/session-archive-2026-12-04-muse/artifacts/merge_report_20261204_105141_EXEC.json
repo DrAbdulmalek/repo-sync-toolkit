@@ -1,0 +1,59 @@
+{
+  "scope": "sorted2/حسابات ابن النفيس",
+  "dry_run": false,
+  "started_at": "2026-12-04 10:51:20",
+  "finished_at": "2026-12-04 10:51:41",
+  "files_in_scope": 5,
+  "indexed_keys": 48443,
+  "summary": {
+    "unique": 5,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 5
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/حسابات ابن النفيس/DOC-20250215-WA0000 (1).xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/حسابات ابن النفيس/DOC-20250215-WA0000 (1).xlsx",
+      "size_bytes": 16258,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/حسابات ابن النفيس/DOC-20250319-WA0073 (2).xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/حسابات ابن النفيس/DOC-20250319-WA0073 (2).xlsx",
+      "size_bytes": 17920,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/حسابات ابن النفيس/DOC-20250319-WA0073.xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/حسابات ابن النفيس/DOC-20250319-WA0073.xlsx",
+      "size_bytes": 22662,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/حسابات ابن النفيس/DOC-20250421-WA0017.xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/حسابات ابن النفيس/DOC-20250421-WA0017.xlsx",
+      "size_bytes": 23303,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/حسابات ابن النفيس/DOC-20250904-WA0073.xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/حسابات ابن النفيس/DOC-20250904-WA0073.xlsx",
+      "size_bytes": 22691,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_105141_EXEC.csv",
+  "json_path": "",
+  "html_path": ""
+}

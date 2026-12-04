@@ -1,0 +1,443 @@
+{
+  "scope": "sorted2/الرضوان",
+  "dry_run": true,
+  "started_at": "2026-12-04 02:50:02",
+  "finished_at": "2026-12-04 02:50:24",
+  "files_in_scope": 53,
+  "indexed_keys": 48077,
+  "summary": {
+    "unique": 31,
+    "duplicates": 22,
+    "conflicts": 0,
+    "total": 53
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/4_5882099969778779882.docx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/4_5882099969778779882.docx",
+      "size_bytes": 462009,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572469380789.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572469380789.jpg",
+      "size_bytes": 36525,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572469385693.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572469385693.jpg",
+      "size_bytes": 54044,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572469563638.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572469563638.jpg",
+      "size_bytes": 58826,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470264909.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470264909.jpg",
+      "size_bytes": 83647,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470269345.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470269345.jpg",
+      "size_bytes": 78051,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470279870.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470279870.jpg",
+      "size_bytes": 40664,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470282684.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470282684.jpg",
+      "size_bytes": 51169,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470285319.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470285319.jpg",
+      "size_bytes": 38803,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470290259.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470290259.jpg",
+      "size_bytes": 58826,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470320478.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470320478.jpg",
+      "size_bytes": 55263,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470336001.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470336001.jpg",
+      "size_bytes": 79540,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470338420.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470338420.jpg",
+      "size_bytes": 54340,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470340572.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470340572.jpg",
+      "size_bytes": 14199,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470342689.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470342689.jpg",
+      "size_bytes": 14383,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470345194.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470345194.jpg",
+      "size_bytes": 19265,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470347270.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470347270.jpg",
+      "size_bytes": 15483,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470349558.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470349558.jpg",
+      "size_bytes": 12989,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470352396.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470352396.jpg",
+      "size_bytes": 17574,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470358077.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470358077.jpg",
+      "size_bytes": 43364,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470360601.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470360601.jpg",
+      "size_bytes": 45462,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470365340.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470365340.jpg",
+      "size_bytes": 70627,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470375651.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470375651.jpg",
+      "size_bytes": 58826,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470381900.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470381900.jpg",
+      "size_bytes": 59142,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470412578.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470412578.jpg",
+      "size_bytes": 27805,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470434474.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470434474.jpg",
+      "size_bytes": 68696,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470440118.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470440118.jpg",
+      "size_bytes": 36525,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/FB_IMG_1572470445954.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/FB_IMG_1572470445954.jpg",
+      "size_bytes": 19977,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20191201-WA0001.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20191201-WA0001.jpg",
+      "size_bytes": 66768,
+      "sha256": "ea98347f566b9e4625dca5d93c1417a3181ed3d161723e0cd935cab95b419b75",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20191201-WA0001.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20191201-WA0003.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20191201-WA0003.jpg",
+      "size_bytes": 43177,
+      "sha256": "589c102df34bccd151cad1bcc400f0ae9a2eb267af99e0c70de6b75348ad2154",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20191201-WA0003.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20191203-WA0002.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20191203-WA0002.jpg",
+      "size_bytes": 83511,
+      "sha256": "d98893f0484108e9d6ee1fc48793884dd28763c2a0b3c75b441d300964c5fd46",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20191203-WA0002.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20191203-WA0003.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20191203-WA0003.jpg",
+      "size_bytes": 82302,
+      "sha256": "7957543f990e992585a057fefc53f63d6eedab73b4744d5162d97da2f2598b81",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20191203-WA0003.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20191203-WA0004.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20191203-WA0004.jpg",
+      "size_bytes": 84533,
+      "sha256": "25c2adf2cba0624f87a8592f340c029846f46584e2ff76ca2880e60c0dc42e05",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20191203-WA0004.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200104-WA0002.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200104-WA0002.jpg",
+      "size_bytes": 127285,
+      "sha256": "d41900932511642708c6a7f53f95efc3c3ab49b076aa78c276d4ac7559bd83c6",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200104-WA0002.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200105-WA0006.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200105-WA0006.jpg",
+      "size_bytes": 50217,
+      "sha256": "075103bd521786760d792d22533a4eb167e955801a8e7df2a536245a370bcdf3",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200105-WA0006.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200113-WA0001.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200113-WA0001.jpg",
+      "size_bytes": 127170,
+      "sha256": "6a5e34c3a60a6b27f853665a08f3c0256119977a054297ddf71a256d3fb8fbc4",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200113-WA0001.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200113-WA0002.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200113-WA0002.jpg",
+      "size_bytes": 85625,
+      "sha256": "6b51a8004740945e11644721c989927fcd06a22a99da227c608728b8186e8a58",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200113-WA0002.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200113-WA0003.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200113-WA0003.jpg",
+      "size_bytes": 127170,
+      "sha256": "6a5e34c3a60a6b27f853665a08f3c0256119977a054297ddf71a256d3fb8fbc4",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200113-WA0003.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200113-WA0004.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200113-WA0004.jpg",
+      "size_bytes": 85625,
+      "sha256": "6b51a8004740945e11644721c989927fcd06a22a99da227c608728b8186e8a58",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200113-WA0004.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200113-WA0006.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200113-WA0006.jpg",
+      "size_bytes": 51254,
+      "sha256": "d29b2813000ee23dcce923216d965b1c8454ffdcaf01d587ebb50461a615d753",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200113-WA0006.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200114-WA0003.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200114-WA0003.jpg",
+      "size_bytes": 113727,
+      "sha256": "29d2c0d96ef7ebe1f51f68e59b3d2d1f5077dd610a537eabcc21758ffc5bea55",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200114-WA0003.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200114-WA0004.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200114-WA0004.jpg",
+      "size_bytes": 109039,
+      "sha256": "401e816621685bffa0e0e8af47343e7669682e6aef7dad3f5a8c40ad7008cf1d",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200114-WA0004.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200114-WA0005.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200114-WA0005.jpg",
+      "size_bytes": 100002,
+      "sha256": "a0c3cb550d4408a07f32f04001ffe44bf6ce4cbbe606d008a153894366780797",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200114-WA0005.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200114-WA0006.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200114-WA0006.jpg",
+      "size_bytes": 113316,
+      "sha256": "c1cd281e8d5ab413b23593a65d238860c283f9d557984df65df652c06181a2b4",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200114-WA0006.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200114-WA0007.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200114-WA0007.jpg",
+      "size_bytes": 195718,
+      "sha256": "1f7c86e930d08a2b04034bc5dae3b0a682e5a772b2901893b4fd18a4fddd0ba5",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200114-WA0007.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200116-WA0002.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200116-WA0002.jpg",
+      "size_bytes": 42670,
+      "sha256": "bdae6b86517e405e66c3c97cb38833b5b09c014c7bb395a78ff9f4c97a659165",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200116-WA0002.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/IMG-20200116-WA0003.jpg",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/IMG-20200116-WA0003.jpg",
+      "size_bytes": 49318,
+      "sha256": "5820402d8476854cb3680a74e4317e0e933cd4e39b85f94a518518dfe92cb000",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/images/IMG-20200116-WA0003.jpg"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/X-Ray tube.docx",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/X-Ray tube.docx",
+      "size_bytes": 46345,
+      "sha256": "e23003efcf34199f7fbbeb383db30711e4e1800b1e994ae8313da81cebc669d9",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/documents/X-Ray tube.docx"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/أسعار الرضوان 2020.xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/أسعار الرضوان 2020.xlsx",
+      "size_bytes": 19771,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/٢٠٢٠٠١٠١_١٨٢٢٥٨.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/٢٠٢٠٠١٠١_١٨٢٢٥٨.jpg",
+      "size_bytes": 5877098,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/٢٠٢٠٠١٠١_١٨٢٣٠٦.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/الرضوان/٢٠٢٠٠١٠١_١٨٢٣٠٦.jpg",
+      "size_bytes": 5323304,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/‫موجودات السيد علي الشعار-1-1.docx",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/‫موجودات السيد علي الشعار-1-1.docx",
+      "size_bytes": 20866,
+      "sha256": "fbca08ebb03489e6f37588194419eac1895d4f7467690e91a817c02206417f7d",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/documents/‫موجودات السيد علي الشعار-1-1.docx"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/الرضوان/‫موجودات السيد علي الشعار-1.docx",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/الرضوان/‫موجودات السيد علي الشعار-1.docx",
+      "size_bytes": 20866,
+      "sha256": "fbca08ebb03489e6f37588194419eac1895d4f7467690e91a817c02206417f7d",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/documents/‫موجودات السيد علي الشعار-1.docx"
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_025024_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

@@ -1,0 +1,91 @@
+{
+  "scope": "sorted2/منوعات",
+  "dry_run": true,
+  "started_at": "2026-12-04 10:48:58",
+  "finished_at": "2026-12-04 10:49:17",
+  "files_in_scope": 9,
+  "indexed_keys": 48197,
+  "summary": {
+    "unique": 9,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 9
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٢٤.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٢٤.jpg",
+      "size_bytes": 2529976,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٣٥.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٣٥.jpg",
+      "size_bytes": 2528317,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٤٢.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٤٢.jpg",
+      "size_bytes": 2513060,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٥٠.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٥٠.jpg",
+      "size_bytes": 2600742,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٥٥.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٣٥٥.jpg",
+      "size_bytes": 2473695,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٤٠٤.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٤٠٤.jpg",
+      "size_bytes": 2559571,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٤٠٩.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٤٠٩.jpg",
+      "size_bytes": 2863809,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٤١٩.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٤١٩.jpg",
+      "size_bytes": 2538635,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٤٢٤.jpg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/منوعات/امتحان العلاج الفيزيائي 042020/٢٠٢٠٠٥٠٢_٠٢١٤٢٤.jpg",
+      "size_bytes": 2460060,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_104917_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

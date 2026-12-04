@@ -1,0 +1,67 @@
+{
+  "scope": "sorted2/رابطة تنظير المفاصل",
+  "dry_run": true,
+  "started_at": "2026-12-04 10:47:18",
+  "finished_at": "2026-12-04 10:47:37",
+  "files_in_scope": 6,
+  "indexed_keys": 48197,
+  "summary": {
+    "unique": 6,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 6
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/رابطة تنظير المفاصل/الملف المالي وملف الأعضاء.xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/رابطة تنظير المفاصل/الملف المالي وملف الأعضاء.xlsx",
+      "size_bytes": 170402,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/رابطة تنظير المفاصل/الملف المالي وملف الأعضاء_040001 (2).xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/رابطة تنظير المفاصل/الملف المالي وملف الأعضاء_040001 (2).xlsx",
+      "size_bytes": 170288,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/رابطة تنظير المفاصل/الملف المالي وملف الأعضاء_040001 (3).xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/رابطة تنظير المفاصل/الملف المالي وملف الأعضاء_040001 (3).xlsx",
+      "size_bytes": 170029,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/رابطة تنظير المفاصل/الملف المالي وملف الأعضاء_040001.xlsx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/رابطة تنظير المفاصل/الملف المالي وملف الأعضاء_040001.xlsx",
+      "size_bytes": 170104,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/رابطة تنظير المفاصل/كشف حساب الرابطة السورية لتنظير المفاصل 2022  2023_071958.pdf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/رابطة تنظير المفاصل/كشف حساب الرابطة السورية لتنظير المفاصل 2022  2023_071958.pdf",
+      "size_bytes": 162000,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/رابطة تنظير المفاصل/لمحة عن إنجازات الرابطة السورية لتنظير المفاصل.docx",
+      "destination": "/run/media/xorthomson/My Passport/sorted/رابطة تنظير المفاصل/لمحة عن إنجازات الرابطة السورية لتنظير المفاصل.docx",
+      "size_bytes": 693191,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_104737_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

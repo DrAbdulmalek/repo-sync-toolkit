@@ -1,0 +1,3 @@
+source,destination,size_bytes,sha256,action,note
+/run/media/xorthomson/My Passport/sorted2/tesseract/OCR/eng/ocr.jpg,/run/media/xorthomson/My Passport/sorted/tesseract/OCR/eng/ocr.jpg,137288,,MOVE_UNIQUE,
+/run/media/xorthomson/My Passport/sorted2/tesseract/OCR/eng/tessdata/eng.traineddata,/run/media/xorthomson/My Passport/sorted/tesseract/OCR/eng/tessdata/eng.traineddata,21876572,,MOVE_UNIQUE,

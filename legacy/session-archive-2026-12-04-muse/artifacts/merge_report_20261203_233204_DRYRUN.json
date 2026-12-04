@@ -1,0 +1,939 @@
+{
+  "scope": "sorted2/compressed",
+  "dry_run": true,
+  "started_at": "2026-12-03 23:31:43",
+  "finished_at": "2026-12-03 23:32:04",
+  "files_in_scope": 115,
+  "indexed_keys": 44354,
+  "summary": {
+    "unique": 115,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 115
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/2.0.2.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/2.0.2.zip",
+      "size_bytes": 3561207,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/ABBYY_FineReader_15.0.114.4683_Corporate_Multilingual_Downloadly.ir.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/ABBYY_FineReader_15.0.114.4683_Corporate_Multilingual_Downloadly.ir.rar",
+      "size_bytes": 574660365,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/ACDSee_Photo_Studio_Ultimate_2021_14.0.1_Build_2451_x64_Downloadly.ir.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/ACDSee_Photo_Studio_Ultimate_2021_14.0.1_Build_2451_x64_Downloadly.ir.rar",
+      "size_bytes": 256092381,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Activation-Wordfast_Pro_5.19.0_full-Mawared-tarjamah.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Activation-Wordfast_Pro_5.19.0_full-Mawared-tarjamah.zip",
+      "size_bytes": 33777,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Adobe_Acrobat_Pro_DC_2020.013.20074_Portable_Downloadly.ir.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Adobe_Acrobat_Pro_DC_2020.013.20074_Portable_Downloadly.ir.rar",
+      "size_bytes": 684654148,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/AmlMaple.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/AmlMaple.zip",
+      "size_bytes": 1157602,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Ashampoo.WinOptimizer.18.00.10.Portable.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Ashampoo.WinOptimizer.18.00.10.Portable.rar",
+      "size_bytes": 18466329,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Ashampoo.WinOptimizer.18.00.11.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Ashampoo.WinOptimizer.18.00.11.rar",
+      "size_bytes": 19643661,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/BSTweaker5_51610.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/BSTweaker5_51610.zip",
+      "size_bytes": 3830372,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Betternet.VPN.5.3.0.433.win.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Betternet.VPN.5.3.0.433.win.rar",
+      "size_bytes": 7404724,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/CCleaner.5.66.7716.All.Portable.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/CCleaner.5.66.7716.All.Portable.rar",
+      "size_bytes": 63456602,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/CCleaner.5.66.7716.All.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/CCleaner.5.66.7716.All.rar",
+      "size_bytes": 22150815,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Capture2Text_v4.6.2_64bit.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Capture2Text_v4.6.2_64bit.zip",
+      "size_bytes": 63570168,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/ClipCache Pro 3.6.0_fu11.7z",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/ClipCache Pro 3.6.0_fu11.7z",
+      "size_bytes": 3583961,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Coolutils.Total.HTML.Converter.5.1.0.83.Portable.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Coolutils.Total.HTML.Converter.5.1.0.83.Portable.rar",
+      "size_bytes": 59099390,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Coolutils.Total.HTML.Converter.5.1.0.84.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Coolutils.Total.HTML.Converter.5.1.0.84.rar",
+      "size_bytes": 111221938,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/DBConvert.Studio.v.1.7.5_fu11.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/DBConvert.Studio.v.1.7.5_fu11.rar",
+      "size_bytes": 60473518,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Duplicate-File-Detective_6.1.67.0_portable_fu11.7z",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Duplicate-File-Detective_6.1.67.0_portable_fu11.7z",
+      "size_bytes": 29725753,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Duplicate.Sweeper.v.1.88_fu11.7z",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Duplicate.Sweeper.v.1.88_fu11.7z",
+      "size_bytes": 3473449,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Easy Duplicate Finder 5.16.0.1026_fu11.7z",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Easy Duplicate Finder 5.16.0.1026_fu11.7z",
+      "size_bytes": 37747753,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/GoodSync Enterprise 10.11.6.7_fu11.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/GoodSync Enterprise 10.11.6.7_fu11.rar",
+      "size_bytes": 42924990,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/GoodSync.Ent.10.11.7.7.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/GoodSync.Ent.10.11.7.7.rar",
+      "size_bytes": 43015765,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/HDCleanerX64.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/HDCleanerX64.zip",
+      "size_bytes": 4203787,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Headway 5th edition Intermediate Student's Book Video.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Headway 5th edition Intermediate Student's Book Video.zip",
+      "size_bytes": 0,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/IObit Driver Booster Pro 7.1.0.533_fu11.7z",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/IObit Driver Booster Pro 7.1.0.533_fu11.7z",
+      "size_bytes": 24622177,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/IObit Uninstaller Pro 9.0.2.20_fu11.7z",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/IObit Uninstaller Pro 9.0.2.20_fu11.7z",
+      "size_bytes": 19105697,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/IObit Uninstaller Pro 9.5.0.6 Setup_Portable_fu11.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/IObit Uninstaller Pro 9.5.0.6 Setup_Portable_fu11.rar",
+      "size_bytes": 42818286,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/IObit_Driver_Booster_Pro_8.4.0.432_Multilingual_Downloadly.ir.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/IObit_Driver_Booster_Pro_8.4.0.432_Multilingual_Downloadly.ir.rar",
+      "size_bytes": 28067908,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/IObit_Uninstaller_Pro_10.5.0.5_Multilingual_Downloadly.ir.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/IObit_Uninstaller_Pro_10.5.0.5_Multilingual_Downloadly.ir.rar",
+      "size_bytes": 34490095,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Internet Download Manager 6.37 Build 10 Retail_fu11.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Internet Download Manager 6.37 Build 10 Retail_fu11.rar",
+      "size_bytes": 10653886,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Internet Download Manager 6.38 Build 21 Multilingual Retail_fu11.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Internet Download Manager 6.38 Build 21 Multilingual Retail_fu11.rar",
+      "size_bytes": 10417262,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Internet Download Manager 6.39 Build 2 Multilingual Retail_fu11.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Internet Download Manager 6.39 Build 2 Multilingual Retail_fu11.rar",
+      "size_bytes": 10506798,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/JiNaOCR_Setup.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/JiNaOCR_Setup.zip",
+      "size_bytes": 47848576,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/KMS_Tools_Portable_13_07_2017.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/KMS_Tools_Portable_13_07_2017.zip",
+      "size_bytes": 603,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Kofax OmniPage Ultimate 19.2 Multilingual [cahdroid.com].zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Kofax OmniPage Ultimate 19.2 Multilingual [cahdroid.com].zip",
+      "size_bytes": 566365987,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/LegalTerms (1).zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/LegalTerms (1).zip",
+      "size_bytes": 633494,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/LegalTerms.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/LegalTerms.zip",
+      "size_bytes": 633494,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Macro_Expert_Enterprise_4.6.5_Downloadly.ir.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Macro_Expert_Enterprise_4.6.5_Downloadly.ir.rar",
+      "size_bytes": 8401541,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Mwared-Tarjma-SDL_Trados_Studio_2019_SR1_Professional_15.1.3.55768.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Mwared-Tarjma-SDL_Trados_Studio_2019_SR1_Professional_15.1.3.55768.zip",
+      "size_bytes": 408635885,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/NPP-Reverse-Text-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/NPP-Reverse-Text-master.zip",
+      "size_bytes": 52419,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Odin3-v3.14.4.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Odin3-v3.14.4.zip",
+      "size_bytes": 4509458,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/PDF.P.R.v7.4.0 2019.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/PDF.P.R.v7.4.0 2019.rar",
+      "size_bytes": 2982263,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Persian-OCR-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Persian-OCR-master.zip",
+      "size_bytes": 20147328,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/RIBES-1.03.1.tar.gz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/RIBES-1.03.1.tar.gz",
+      "size_bytes": 13107,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/RMM_Bypass_v3_corsicanu.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/RMM_Bypass_v3_corsicanu.zip",
+      "size_bytes": 6377,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Ratiborus KMS Tools 01.05.2020 [FileCR].zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Ratiborus KMS Tools 01.05.2020 [FileCR].zip",
+      "size_bytes": 52125577,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Readiris_Corporate_17.3_Build_95_Multilingual_Downloadly.ir.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Readiris_Corporate_17.3_Build_95_Multilingual_Downloadly.ir.rar",
+      "size_bytes": 483724830,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/SARDU_343.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/SARDU_343.zip",
+      "size_bytes": 32593637,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Samsung-Usb-Driver-v1.5.55.0.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Samsung-Usb-Driver-v1.5.55.0.rar",
+      "size_bytes": 9309990,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Samsung_USB_Driver_v1.7.31.0.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Samsung_USB_Driver_v1.7.31.0.zip",
+      "size_bytes": 20582700,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Setup.Xbench.x64.3.0.1520.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Setup.Xbench.x64.3.0.1520.zip",
+      "size_bytes": 9058741,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Simple.Duplicate.Finder.v.1.1.8.0_fu11.7z",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Simple.Duplicate.Finder.v.1.1.8.0_fu11.7z",
+      "size_bytes": 2307657,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Softany WinCHM Pro 5.39_fu11.7z",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Softany WinCHM Pro 5.39_fu11.7z",
+      "size_bytes": 6449425,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/TWRP SAMSUNG One UI A7 2018 A750 Pie.tar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/TWRP SAMSUNG One UI A7 2018 A750 Pie.tar",
+      "size_bytes": 30146607,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Tera3.6.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Tera3.6.zip",
+      "size_bytes": 7453584,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Tess4J-3.4.8-src.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Tess4J-3.4.8-src.zip",
+      "size_bytes": 31535480,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Twrp_3.2.3-1_a750_251218.tar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Twrp_3.2.3-1_a750_251218.tar",
+      "size_bytes": 29091840,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/VietOCR.NET-5.7.3_64.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/VietOCR.NET-5.7.3_64.zip",
+      "size_bytes": 11962744,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/WinsockReset.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/WinsockReset.zip",
+      "size_bytes": 150059,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Wondershare_PDFelement_Professional_7.6.8.5031_Multilingual_Downloadly.ir.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Wondershare_PDFelement_Professional_7.6.8.5031_Multilingual_Downloadly.ir.rar",
+      "size_bytes": 93248489,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/Wordfast.Pro.v5.6.0.Cracked.File.Only_pd.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/Wordfast.Pro.v5.6.0.Cracked.File.Only_pd.zip",
+      "size_bytes": 35639,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/XMLConverter-SchemaST4.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/XMLConverter-SchemaST4.zip",
+      "size_bytes": 2669,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/XnView-win-full.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/XnView-win-full.zip",
+      "size_bytes": 26186228,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/anymalign2.5 (1).zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/anymalign2.5 (1).zip",
+      "size_bytes": 28717,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/anymalign2.5.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/anymalign2.5.zip",
+      "size_bytes": 28717,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/apache-joshua-ar-en-2016-11-18.tgz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/apache-joshua-ar-en-2016-11-18.tgz",
+      "size_bytes": 0,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/apertium-languages-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/apertium-languages-master.zip",
+      "size_bytes": 16626,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/arduino-work-shop.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/arduino-work-shop.zip",
+      "size_bytes": 7931748492,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/avz5.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/avz5.zip",
+      "size_bytes": 14007652,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/boost_1_76_0.tar.gz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/boost_1_76_0.tar.gz",
+      "size_bytes": 130274594,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/coreutils-5.3.0-src.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/coreutils-5.3.0-src.zip",
+      "size_bytes": 9371720,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/cygwin64.tgz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/cygwin64.tgz",
+      "size_bytes": 1294994188,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/fast_align-master (1).zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/fast_align-master (1).zip",
+      "size_bytes": 24862,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/fast_align-master (2).zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/fast_align-master (2).zip",
+      "size_bytes": 24862,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/fast_align-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/fast_align-master.zip",
+      "size_bytes": 24862,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/finger_unlock_1.2.0.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/finger_unlock_1.2.0.zip",
+      "size_bytes": 9975961,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/irstlm-5.80.08.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/irstlm-5.80.08.zip",
+      "size_bytes": 11873181,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/javascript-dom.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/javascript-dom.zip",
+      "size_bytes": 2189409352,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/learn-javascript-bom.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/learn-javascript-bom.zip",
+      "size_bytes": 630387704,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/linux-64bit.gz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/linux-64bit.gz",
+      "size_bytes": 1483995899,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/memoQ-Plugin-SDL-Trados-8-4.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/memoQ-Plugin-SDL-Trados-8-4.zip",
+      "size_bytes": 1137098,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/memoQSilentSetup.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/memoQSilentSetup.zip",
+      "size_bytes": 22971,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/memoQ_project_manager_9.7.6_En_Ru_fu11.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/memoQ_project_manager_9.7.6_En_Ru_fu11.rar",
+      "size_bytes": 195464974,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/memoQ_template_sample_scripts.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/memoQ_template_sample_scripts.zip",
+      "size_bytes": 98781,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/mgiza-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/mgiza-master.zip",
+      "size_bytes": 1947364,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/mgizapp-0.7.3.1.tgz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/mgizapp-0.7.3.1.tgz",
+      "size_bytes": 535712,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/moses-2010-08-13.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/moses-2010-08-13.zip",
+      "size_bytes": 20483786,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/mosesdecoder-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/mosesdecoder-master.zip",
+      "size_bytes": 19227293,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/name,url,username,password.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/name,url,username,password.rar",
+      "size_bytes": 3618,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/opencv-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/opencv-master.zip",
+      "size_bytes": 93255777,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/pdfCropMargins-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/pdfCropMargins-master.zip",
+      "size_bytes": 3147635,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/platform-tools_r30.0.1-windows.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/platform-tools_r30.0.1-windows.zip",
+      "size_bytes": 8256593,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/pyglossary-2011.06.16_2.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/pyglossary-2011.06.16_2.zip",
+      "size_bytes": 1636709,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/python-network-programming.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/python-network-programming.zip",
+      "size_bytes": 2353553820,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/python-programming.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/python-programming.zip",
+      "size_bytes": 2536098762,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/sample-models.tgz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/sample-models.tgz",
+      "size_bytes": 10956904,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/sardu_3.4.3-linux.tar.gz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/sardu_3.4.3-linux.tar.gz",
+      "size_bytes": 34821977,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/slatetrial-1.4.11-windows-installer.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/slatetrial-1.4.11-windows-installer.rar",
+      "size_bytes": 6447603,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/tercom-0.7.25.tgz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/tercom-0.7.25.tgz",
+      "size_bytes": 123407,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/tesseract-gui-2.9 (1).tar.gz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/tesseract-gui-2.9 (1).tar.gz",
+      "size_bytes": 29329,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/tesseract-gui-2.9.tar.gz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/tesseract-gui-2.9.tar.gz",
+      "size_bytes": 29329,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/tesseract-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/tesseract-master.zip",
+      "size_bytes": 2502417,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/translate-toolkit-2.3.0.tar.gz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/translate-toolkit-2.3.0.tar.gz",
+      "size_bytes": 7635702,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/ubuntu-17.04.gz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/ubuntu-17.04.gz",
+      "size_bytes": 120382471,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/unfiled_22.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/unfiled_22.zip",
+      "size_bytes": 169848,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/win10.gz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/win10.gz",
+      "size_bytes": 106476506,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/xmlrpc-c-1.51.07 (1).tgz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/xmlrpc-c-1.51.07 (1).tgz",
+      "size_bytes": 933164,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/xmlrpc-c-1.51.07.tgz",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/xmlrpc-c-1.51.07.tgz",
+      "size_bytes": 933164,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/xslate.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/xslate.rar",
+      "size_bytes": 245080666,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/أساسيات-c.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/أساسيات-c.zip",
+      "size_bytes": 669843023,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/احترف-c-sharp_18-11-32.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/احترف-c-sharp_18-11-32.zip",
+      "size_bytes": 3232084261,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/احترف-javascript.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/احترف-javascript.zip",
+      "size_bytes": 2884040236,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/دورة-Ruby.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/دورة-Ruby.zip",
+      "size_bytes": 521640277,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/دورة-بايثون-كاملة.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/دورة-بايثون-كاملة.zip",
+      "size_bytes": 910343902,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/compressed/كورس كامل في الترجمة القانونية.rar",
+      "destination": "/run/media/xorthomson/My Passport/sorted/compressed/كورس كامل في الترجمة القانونية.rar",
+      "size_bytes": 233643816,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261203_233204_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

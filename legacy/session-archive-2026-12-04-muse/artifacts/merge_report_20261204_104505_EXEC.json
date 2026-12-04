@@ -1,0 +1,27 @@
+{
+  "scope": "sorted2/english learning",
+  "dry_run": false,
+  "started_at": "2026-12-04 10:44:44",
+  "finished_at": "2026-12-04 10:45:05",
+  "files_in_scope": 1,
+  "indexed_keys": 48130,
+  "summary": {
+    "unique": 1,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 1
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/english learning/duolingo/imgtopdf_generated_١٠٠٧١٩١٦١٩٠٢٢.pdf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/english learning/duolingo/imgtopdf_generated_١٠٠٧١٩١٦١٩٠٢٢.pdf",
+      "size_bytes": 1664515,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_104505_EXEC.csv",
+  "json_path": "",
+  "html_path": ""
+}

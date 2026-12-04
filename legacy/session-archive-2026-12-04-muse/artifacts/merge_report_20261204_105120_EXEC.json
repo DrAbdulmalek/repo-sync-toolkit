@@ -1,0 +1,1475 @@
+{
+  "scope": "sorted2/programmimg",
+  "dry_run": false,
+  "started_at": "2026-12-04 10:50:52",
+  "finished_at": "2026-12-04 10:51:20",
+  "files_in_scope": 182,
+  "indexed_keys": 48268,
+  "summary": {
+    "unique": 175,
+    "duplicates": 7,
+    "conflicts": 0,
+    "total": 182
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/MateCat-develop.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/MateCat-develop.zip",
+      "size_bytes": 19481159,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/SetPythonDefault.ps1",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/SetPythonDefault.ps1",
+      "size_bytes": 825,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/TabNine-0.0.7.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/TabNine-0.0.7.zip",
+      "size_bytes": 1643514,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/TabNine-1.220.0.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/TabNine-1.220.0.zip",
+      "size_bytes": 3497025,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/code.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/code.py",
+      "size_bytes": 8080,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/code1.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/code1.py",
+      "size_bytes": 1435,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/code2 (2).py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/code2 (2).py",
+      "size_bytes": 8080,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/code2.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/code2.py",
+      "size_bytes": 7168,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/code3.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/code3.py",
+      "size_bytes": 4397,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/deepseek_bash_20250418_5a9bbf.sh",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/deepseek_bash_20250418_5a9bbf.sh",
+      "size_bytes": 41,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/deepseek_python_20250418_06fc9a.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/deepseek_python_20250418_06fc9a.py",
+      "size_bytes": 8024,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/deepseek_python_20250418_4929cd.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/deepseek_python_20250418_4929cd.py",
+      "size_bytes": 6219,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/.github/ISSUE_TEMPLATE/unmaintained.md",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/.github/ISSUE_TEMPLATE/unmaintained.md",
+      "size_bytes": 432,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/.gitignore",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/.gitignore",
+      "size_bytes": 237,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/.travis.yml",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/.travis.yml",
+      "size_bytes": 1263,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/LICENSE",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/LICENSE",
+      "size_bytes": 1081,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/Makefile",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/Makefile",
+      "size_bytes": 914,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/README.md",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/README.md",
+      "size_bytes": 3024,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/__pycache__/setup.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/__pycache__/setup.cpython-313.pyc",
+      "size_bytes": 2385,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/__init__.py",
+      "size_bytes": 23,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/__main__.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/__main__.py",
+      "size_bytes": 407,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/__pycache__/__init__.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 186,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/__pycache__/__main__.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/__pycache__/__main__.cpython-313.pyc",
+      "size_bytes": 1062,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/__pycache__/app.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/__pycache__/app.cpython-313.pyc",
+      "size_bytes": 95227,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/app.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/app.py",
+      "size_bytes": 71436,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/programmimg/kivy-designer/designer/components/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/__pycache__/__init__.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 170,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/__pycache__/buildozer_spec_editor.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/__pycache__/buildozer_spec_editor.cpython-313.pyc",
+      "size_bytes": 11655,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/__pycache__/designer_content.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/__pycache__/designer_content.cpython-313.pyc",
+      "size_bytes": 18678,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/buildozer_spec_editor.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/buildozer_spec_editor.py",
+      "size_bytes": 7861,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/designer_content.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/designer_content.py",
+      "size_bytes": 15919,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/dialogs/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/programmimg/kivy-designer/designer/components/dialogs/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/dialogs/about.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/dialogs/about.py",
+      "size_bytes": 342,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/dialogs/add_file.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/dialogs/add_file.py",
+      "size_bytes": 3386,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/dialogs/help.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/dialogs/help.py",
+      "size_bytes": 528,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/dialogs/new_project.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/dialogs/new_project.py",
+      "size_bytes": 5582,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/dialogs/recent.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/dialogs/recent.py",
+      "size_bytes": 2934,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/edit_contextual_view.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/edit_contextual_view.py",
+      "size_bytes": 3247,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/event_viewer.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/event_viewer.py",
+      "size_bytes": 10987,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/kivy_console.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/kivy_console.py",
+      "size_bytes": 33136,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/kv_lang_area.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/kv_lang_area.py",
+      "size_bytes": 29790,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/playground.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/playground.py",
+      "size_bytes": 46847,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/playground_size_selector.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/playground_size_selector.py",
+      "size_bytes": 8146,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/property_viewer.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/property_viewer.py",
+      "size_bytes": 11238,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/run_contextual_view.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/run_contextual_view.py",
+      "size_bytes": 4532,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/start_page.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/start_page.py",
+      "size_bytes": 2797,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/statusbar.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/statusbar.py",
+      "size_bytes": 6993,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/toolbox.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/toolbox.py",
+      "size_bytes": 4500,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/ui_creator.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/ui_creator.py",
+      "size_bytes": 4387,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/components/widgets_tree.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/components/widgets_tree.py",
+      "size_bytes": 5490,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/config.ini",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/config.ini",
+      "size_bytes": 1196,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/core/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/programmimg/kivy-designer/designer/core/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/core/builder.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/core/builder.py",
+      "size_bytes": 19668,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/core/profile_settings.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/core/profile_settings.py",
+      "size_bytes": 9051,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/core/project_manager.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/core/project_manager.py",
+      "size_bytes": 16928,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/core/project_settings.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/core/project_settings.py",
+      "size_bytes": 2059,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/core/recent_manager.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/core/recent_manager.py",
+      "size_bytes": 2291,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/core/settings.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/core/settings.py",
+      "size_bytes": 4520,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/core/shortcuts.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/core/shortcuts.py",
+      "size_bytes": 8698,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/core/undo_manager.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/core/undo_manager.py",
+      "size_bytes": 5814,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/icons/error.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/icons/error.png",
+      "size_bytes": 496,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/icons/info.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/icons/info.png",
+      "size_bytes": 1599,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/icons/loading.gif",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/icons/loading.gif",
+      "size_bytes": 2890,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/default.spec",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/default.spec",
+      "size_bytes": 6820,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/images/actionbar.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/images/actionbar.png",
+      "size_bytes": 11019,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/images/boxlayout.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/images/boxlayout.png",
+      "size_bytes": 3917,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/images/carousel_actionbar.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/images/carousel_actionbar.png",
+      "size_bytes": 8050,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/images/floatlayout.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/images/floatlayout.png",
+      "size_bytes": 3664,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/images/screenmanager.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/images/screenmanager.png",
+      "size_bytes": 4201,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/images/screenmanager_actionbar.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/images/screenmanager_actionbar.png",
+      "size_bytes": 7428,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/images/tabbedpanel.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/images/tabbedpanel.png",
+      "size_bytes": 5488,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/images/textinput_scrollview.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/images/textinput_scrollview.png",
+      "size_bytes": 3614,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_actionbar_carousel_kv",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_actionbar_carousel_kv",
+      "size_bytes": 1075,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_actionbar_carousel_py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_actionbar_carousel_py",
+      "size_bytes": 2384,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_actionbar_kv",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_actionbar_kv",
+      "size_bytes": 841,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_actionbar_py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_actionbar_py",
+      "size_bytes": 951,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_boxlayout_kv",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_boxlayout_kv",
+      "size_bytes": 230,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_boxlayout_py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_boxlayout_py",
+      "size_bytes": 1241,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_floatlayout_kv",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_floatlayout_kv",
+      "size_bytes": 231,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_floatlayout_py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_floatlayout_py",
+      "size_bytes": 1280,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_screen_manager_actionbar_kv",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_screen_manager_actionbar_kv",
+      "size_bytes": 666,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_screen_manager_actionbar_py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_screen_manager_actionbar_py",
+      "size_bytes": 1215,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_screen_manager_kv",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_screen_manager_kv",
+      "size_bytes": 231,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_screen_manager_py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_screen_manager_py",
+      "size_bytes": 1134,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_tabbed_panel_kv",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_tabbed_panel_kv",
+      "size_bytes": 313,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_tabbed_panel_py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_tabbed_panel_py",
+      "size_bytes": 276,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_textinput_scrollview_kv",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_textinput_scrollview_kv",
+      "size_bytes": 161,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/new_templates/template_textinput_scrollview_py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/new_templates/template_textinput_scrollview_py",
+      "size_bytes": 231,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/profiles/android_buildozer.ini",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/profiles/android_buildozer.ini",
+      "size_bytes": 134,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/profiles/desktop.ini",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/profiles/desktop.ini",
+      "size_bytes": 118,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/profiles/ios_buildozer.ini",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/profiles/ios_buildozer.ini",
+      "size_bytes": 126,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/build_profile.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/build_profile.json",
+      "size_bytes": 1271,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/buildozer_settings.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/buildozer_settings.json",
+      "size_bytes": 120,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/buildozer_spec_android.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/buildozer_spec_android.json",
+      "size_bytes": 10467,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/buildozer_spec_app.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/buildozer_spec_app.json",
+      "size_bytes": 5678,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/buildozer_spec_buildozer.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/buildozer_spec_buildozer.json",
+      "size_bytes": 656,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/buildozer_spec_ios.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/buildozer_spec_ios.json",
+      "size_bytes": 925,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/designer_settings.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/designer_settings.json",
+      "size_bytes": 1270,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/hanga_settings.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/hanga_settings.json",
+      "size_bytes": 114,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/proj_settings_proj_prop.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/proj_settings_proj_prop.json",
+      "size_bytes": 129,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/proj_settings_shell_env.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/proj_settings_shell_env.json",
+      "size_bytes": 263,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/data/settings/shortcuts.json",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/data/settings/shortcuts.json",
+      "size_bytes": 3024,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/designer.kv",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/designer.kv",
+      "size_bytes": 58818,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/help.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/help.rst",
+      "size_bytes": 13740,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/tools/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/programmimg/kivy-designer/designer/tools/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/tools/bug_reporter.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/tools/bug_reporter.py",
+      "size_bytes": 5744,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/tools/git_integration.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/tools/git_integration.py",
+      "size_bytes": 17899,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/tools/ssh-agent/ssh.bat",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/tools/ssh-agent/ssh.bat",
+      "size_bytes": 22,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/tools/ssh-agent/ssh.sh",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/tools/ssh-agent/ssh.sh",
+      "size_bytes": 13,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/tools/ssh-agent/ssh_cmd.bat",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/tools/ssh-agent/ssh_cmd.bat",
+      "size_bytes": 2217,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/tools/ssh-agent/ssh_status.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/tools/ssh-agent/ssh_status.txt",
+      "size_bytes": 0,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/tools/tools.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/tools/tools.py",
+      "size_bytes": 6824,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/programmimg/kivy-designer/designer/uix/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/__pycache__/__init__.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 163,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/__pycache__/code_input.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/__pycache__/code_input.cpython-313.pyc",
+      "size_bytes": 7017,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/__pycache__/completion_bubble.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/__pycache__/completion_bubble.cpython-313.pyc",
+      "size_bytes": 12683,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/__pycache__/confirmation_dialog.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/__pycache__/confirmation_dialog.cpython-313.pyc",
+      "size_bytes": 2595,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/__pycache__/py_code_input.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/__pycache__/py_code_input.cpython-313.pyc",
+      "size_bytes": 6979,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/__pycache__/settings.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/__pycache__/settings.cpython-313.pyc",
+      "size_bytes": 24499,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/action_items.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/action_items.py",
+      "size_bytes": 6004,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/code_find.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/code_find.py",
+      "size_bytes": 1554,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/code_input.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/code_input.py",
+      "size_bytes": 6211,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/completion_bubble.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/completion_bubble.py",
+      "size_bytes": 8949,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/confirmation_dialog.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/confirmation_dialog.py",
+      "size_bytes": 1603,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/contextual.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/contextual.py",
+      "size_bytes": 22254,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/info_bubble.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/info_bubble.py",
+      "size_bytes": 1651,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/input_dialog.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/input_dialog.py",
+      "size_bytes": 1953,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/py_code_input.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/py_code_input.py",
+      "size_bytes": 4901,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/py_console.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/py_console.py",
+      "size_bytes": 10572,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/sandbox.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/sandbox.py",
+      "size_bytes": 1665,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/uix/settings.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/uix/settings.py",
+      "size_bytes": 21908,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/utils/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/programmimg/kivy-designer/designer/utils/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/utils/__pycache__/__init__.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/utils/__pycache__/__init__.cpython-313.pyc",
+      "size_bytes": 165,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/utils/__pycache__/utils.cpython-313.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/utils/__pycache__/utils.cpython-313.pyc",
+      "size_bytes": 9389,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/utils/constants.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/utils/constants.py",
+      "size_bytes": 223,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/utils/toolbox_widgets.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/utils/toolbox_widgets.py",
+      "size_bytes": 2646,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/designer/utils/utils.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/designer/utils/utils.py",
+      "size_bytes": 6278,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/Makefile",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/Makefile",
+      "size_bytes": 7442,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/doc-requirements.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/doc-requirements.txt",
+      "size_bytes": 29,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/buildozer.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/buildozer.rst",
+      "size_bytes": 1542,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/conf.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/conf.py",
+      "size_bytes": 9344,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/contribute.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/contribute.rst",
+      "size_bytes": 1269,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/img/kd_bug_reporter.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/img/kd_bug_reporter.png",
+      "size_bytes": 99172,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/img/kd_build_profiles.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/img/kd_build_profiles.png",
+      "size_bytes": 43070,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/img/kd_buildozer_editor.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/img/kd_buildozer_editor.png",
+      "size_bytes": 126186,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/img/kd_interface.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/img/kd_interface.png",
+      "size_bytes": 103510,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/img/kd_new_project.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/img/kd_new_project.png",
+      "size_bytes": 39037,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/img/kd_playground_settings.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/img/kd_playground_settings.png",
+      "size_bytes": 24024,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/img/kd_setup_y.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/img/kd_setup_y.png",
+      "size_bytes": 16375,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/img/logo.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/img/logo.png",
+      "size_bytes": 7435,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/index.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/index.rst",
+      "size_bytes": 1114,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/installation.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/installation.rst",
+      "size_bytes": 1291,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/quickstart.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/quickstart.rst",
+      "size_bytes": 8888,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/docs/source/tools.rst",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/docs/source/tools.rst",
+      "size_bytes": 2529,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/kivy_designer.egg-info/PKG-INFO",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/kivy_designer.egg-info/PKG-INFO",
+      "size_bytes": 3723,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/kivy_designer.egg-info/SOURCES.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/kivy_designer.egg-info/SOURCES.txt",
+      "size_bytes": 4437,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/kivy_designer.egg-info/dependency_links.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/kivy_designer.egg-info/dependency_links.txt",
+      "size_bytes": 1,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/kivy_designer.egg-info/entry_points.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/kivy_designer.egg-info/entry_points.txt",
+      "size_bytes": 52,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/kivy_designer.egg-info/requires.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/kivy_designer.egg-info/requires.txt",
+      "size_bytes": 104,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/kivy_designer.egg-info/top_level.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/kivy_designer.egg-info/top_level.txt",
+      "size_bytes": 9,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/kivy_designer.png",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/kivy_designer.png",
+      "size_bytes": 99850,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/requirements.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/requirements.txt",
+      "size_bytes": 117,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/setup.cfg",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/setup.cfg",
+      "size_bytes": 38,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/setup.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/setup.py",
+      "size_bytes": 1810,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tests/__init__.py",
+      "destination": "/run/media/xorthomson/My Passport/_Merge_Duplicates/programmimg/kivy-designer/tests/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "action": "DUPLICATE_HASH",
+      "note": "twin_elsewhere=/run/media/xorthomson/My Passport/sorted/linux apps/tor-browser_en-US/Browser/TorBrowser/Tor/PluggableTransports/fte/__init__.py"
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tests/buildozer.spec",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tests/buildozer.spec",
+      "size_bytes": 5620,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tests/test_apps.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tests/test_apps.py",
+      "size_bytes": 575,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tests/test_buildozer_spec_editor.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tests/test_buildozer_spec_editor.py",
+      "size_bytes": 648,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tests/test_kv_lang_area.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tests/test_kv_lang_area.py",
+      "size_bytes": 1674,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tests/test_playground.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tests/test_playground.py",
+      "size_bytes": 808,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tests/test_uix.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tests/test_uix.py",
+      "size_bytes": 1949,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tools/pep8checker/pep8.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tools/pep8checker/pep8.py",
+      "size_bytes": 72779,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tools/pep8checker/pep8base.html",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tools/pep8checker/pep8base.html",
+      "size_bytes": 19384,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tools/pep8checker/pep8kivy.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tools/pep8checker/pep8kivy.py",
+      "size_bytes": 3712,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer/tools/pep8checker/pre-commit.githook",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer/tools/pep8checker/pre-commit.githook",
+      "size_bytes": 2712,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer-master (1).zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer-master (1).zip",
+      "size_bytes": 758006,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/kivy-designer-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/kivy-designer-master.zip",
+      "size_bytes": 758006,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/ocr_merger_gui.cpython-312.pyc",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/ocr_merger_gui.cpython-312.pyc",
+      "size_bytes": 17361,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/ocr_merger_gui.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/ocr_merger_gui.py",
+      "size_bytes": 10746,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/script.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/script.py",
+      "size_bytes": 7337,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/test_qt.py",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/test_qt.py",
+      "size_bytes": 189,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/programmimg/xbench-file-formats-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/programmimg/xbench-file-formats-master.zip",
+      "size_bytes": 6561,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_105120_EXEC.csv",
+  "json_path": "",
+  "html_path": ""
+}

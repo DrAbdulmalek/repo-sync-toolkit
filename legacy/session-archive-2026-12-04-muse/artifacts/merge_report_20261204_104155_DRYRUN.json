@@ -1,0 +1,75 @@
+{
+  "scope": "sorted2/aurdino",
+  "dry_run": true,
+  "started_at": "2026-12-04 10:41:37",
+  "finished_at": "2026-12-04 10:41:55",
+  "files_in_scope": 7,
+  "indexed_keys": 48108,
+  "summary": {
+    "unique": 7,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 7
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/aurdino/Arduino-1.8.10.exe",
+      "destination": "/run/media/xorthomson/My Passport/sorted/aurdino/Arduino-1.8.10.exe",
+      "size_bytes": 122181280,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/aurdino/Mach3_R3.043.066/1. Install/Mach3Version3.043.066.exe",
+      "destination": "/run/media/xorthomson/My Passport/sorted/aurdino/Mach3_R3.043.066/1. Install/Mach3Version3.043.066.exe",
+      "size_bytes": 26972252,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/aurdino/Mach3_R3.043.066/2. Crack/Mach3.exe",
+      "destination": "/run/media/xorthomson/My Passport/sorted/aurdino/Mach3_R3.043.066/2. Crack/Mach3.exe",
+      "size_bytes": 4456960,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/aurdino/Mach3_R3.043.066/5. editor skins/MachScreenV1.53a.exe",
+      "destination": "/run/media/xorthomson/My Passport/sorted/aurdino/Mach3_R3.043.066/5. editor skins/MachScreenV1.53a.exe",
+      "size_bytes": 1749575,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/aurdino/Universal-G-Code-Sender-master.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/aurdino/Universal-G-Code-Sender-master.zip",
+      "size_bytes": 9634679,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/aurdino/UniversalGcodeSender.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/aurdino/UniversalGcodeSender.zip",
+      "size_bytes": 25946460,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/aurdino/XLoader.zip",
+      "destination": "/run/media/xorthomson/My Passport/sorted/aurdino/XLoader.zip",
+      "size_bytes": 694591,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_104155_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

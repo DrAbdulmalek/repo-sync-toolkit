@@ -1,0 +1,18 @@
+{
+  "scope": "sorted2/mp4",
+  "dry_run": true,
+  "started_at": "2026-12-04 00:33:03",
+  "finished_at": "2026-12-04 00:33:27",
+  "files_in_scope": 0,
+  "indexed_keys": 44470,
+  "summary": {
+    "unique": 0,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 0
+  },
+  "actions": [],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261204_003327_DRYRUN.csv",
+  "json_path": "",
+  "html_path": ""
+}

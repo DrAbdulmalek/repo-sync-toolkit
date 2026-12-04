@@ -1,0 +1,2843 @@
+{
+  "scope": "sorted2/Fonts",
+  "dry_run": false,
+  "started_at": "2026-12-03 03:33:19",
+  "finished_at": "2026-12-03 03:33:47",
+  "files_in_scope": 353,
+  "indexed_keys": 39882,
+  "summary": {
+    "unique": 353,
+    "duplicates": 0,
+    "conflicts": 0,
+    "total": 353
+  },
+  "actions": [
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/AdobeArabic-Regular_2345_041710.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/AdobeArabic-Regular_2345_041710.otf",
+      "size_bytes": 2556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/AdobeArabic-Regular_2363_041717.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/AdobeArabic-Regular_2363_041717.otf",
+      "size_bytes": 2556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/AdobeArabic-Regular_2371_041724.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/AdobeArabic-Regular_2371_041724.otf",
+      "size_bytes": 2556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/AdobeArabic-Regular_2380_041730.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/AdobeArabic-Regular_2380_041730.otf",
+      "size_bytes": 2556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/AdobeArabic-Regular_2395_041738.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/AdobeArabic-Regular_2395_041738.otf",
+      "size_bytes": 2556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/AdobeArabic-Regular_2404_041744.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/AdobeArabic-Regular_2404_041744.otf",
+      "size_bytes": 2556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/AdobeArabic-Regular_2414_041750.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/AdobeArabic-Regular_2414_041750.otf",
+      "size_bytes": 2556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/AdobeArabic-Regular_2422_041753.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/AdobeArabic-Regular_2422_041753.otf",
+      "size_bytes": 2556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/AdobeArabic-Regular_28_041410.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/AdobeArabic-Regular_28_041410.otf",
+      "size_bytes": 2548,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_1139_060866.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_1139_060866.ttf",
+      "size_bytes": 52472,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_1920_0816235.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_1920_0816235.ttf",
+      "size_bytes": 37100,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_1920_081644.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_1920_081644.ttf",
+      "size_bytes": 37096,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_197_081610.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_197_081610.ttf",
+      "size_bytes": 37100,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_197_0816201.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_197_0816201.ttf",
+      "size_bytes": 37100,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_2710_0816243.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_2710_0816243.ttf",
+      "size_bytes": 37212,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_2710_081652.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_2710_081652.ttf",
+      "size_bytes": 37208,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_3720_0816256.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_3720_0816256.ttf",
+      "size_bytes": 37136,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_3720_081665.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_3720_081665.ttf",
+      "size_bytes": 37132,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_4005_0816260.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_4005_0816260.ttf",
+      "size_bytes": 37064,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_4005_081669.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_4005_081669.ttf",
+      "size_bytes": 37060,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_410_081619.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_410_081619.ttf",
+      "size_bytes": 37116,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_410_0816210.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_410_0816210.ttf",
+      "size_bytes": 37116,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_4932_0816272.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_4932_0816272.ttf",
+      "size_bytes": 37132,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_4932_081681.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_4932_081681.ttf",
+      "size_bytes": 37128,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_4_08160.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_4_08160.ttf",
+      "size_bytes": 37084,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_4_0816191.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_4_0816191.ttf",
+      "size_bytes": 37092,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_5502_0816284.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_5502_0816284.ttf",
+      "size_bytes": 37016,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_5502_081693.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_5502_081693.ttf",
+      "size_bytes": 37012,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_59_0816196.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_59_0816196.ttf",
+      "size_bytes": 37136,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_59_08165.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_59_08165.ttf",
+      "size_bytes": 37128,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_6090_0816104.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_6090_0816104.ttf",
+      "size_bytes": 37012,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_6090_0816295.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_6090_0816295.ttf",
+      "size_bytes": 37012,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_6711_0816118.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_6711_0816118.ttf",
+      "size_bytes": 37040,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_6711_0816309.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_6711_0816309.ttf",
+      "size_bytes": 37040,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_7125_0816128.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_7125_0816128.ttf",
+      "size_bytes": 37100,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_7125_0816319.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_7125_0816319.ttf",
+      "size_bytes": 37100,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_7475_0816137.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_7475_0816137.ttf",
+      "size_bytes": 37064,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_7475_0816328.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_7475_0816328.ttf",
+      "size_bytes": 37064,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_7863_0816149.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_7863_0816149.ttf",
+      "size_bytes": 37112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_7863_0816340.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_7863_0816340.ttf",
+      "size_bytes": 37112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_8208_0816157.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_8208_0816157.ttf",
+      "size_bytes": 37116,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_8208_0816348.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_8208_0816348.ttf",
+      "size_bytes": 37116,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_853_0816220.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_853_0816220.ttf",
+      "size_bytes": 37124,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_853_081629.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_853_081629.ttf",
+      "size_bytes": 37124,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_8891_0816170.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_8891_0816170.ttf",
+      "size_bytes": 37108,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_8891_0816361.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_8891_0816361.ttf",
+      "size_bytes": 37108,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_9448_0816184.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_9448_0816184.ttf",
+      "size_bytes": 37124,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial-BoldMT_9448_0816375.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial-BoldMT_9448_0816375.ttf",
+      "size_bytes": 37124,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1122_060864.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1122_060864.ttf",
+      "size_bytes": 70608,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1291_041626.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1291_041626.ttf",
+      "size_bytes": 35108,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1291_0416680.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1291_0416680.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1320_041652.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1320_041652.ttf",
+      "size_bytes": 35108,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1320_0416706.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1320_0416706.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1437_0416164.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1437_0416164.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1437_0416818.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1437_0416818.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_146_060815.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_146_060815.ttf",
+      "size_bytes": 61536,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1475_0416202.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1475_0416202.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1475_0416856.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1475_0416856.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1491_0416217.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1491_0416217.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1491_0416871.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1491_0416871.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_149_04141.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_149_04141.ttf",
+      "size_bytes": 17140,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1510_0416234.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1510_0416234.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1510_0416888.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1510_0416888.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1542_0416263.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1542_0416263.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1542_0416917.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1542_0416917.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1783_04161160.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1783_04161160.ttf",
+      "size_bytes": 35116,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_1783_0416506.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_1783_0416506.ttf",
+      "size_bytes": 35112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_2014_0816242.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_2014_0816242.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_2014_081651.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_2014_081651.ttf",
+      "size_bytes": 12896,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_2697_04171.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_2697_04171.ttf",
+      "size_bytes": 17144,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_319_060822.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_319_060822.ttf",
+      "size_bytes": 67092,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_349_060824.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_349_060824.ttf",
+      "size_bytes": 66136,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_5037_0816281.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_5037_0816281.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_5037_081690.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_5037_081690.ttf",
+      "size_bytes": 12896,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_5516_0816100.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_5516_0816100.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_5516_0816291.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_5516_0816291.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_579_060833.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_579_060833.ttf",
+      "size_bytes": 47212,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_6115_0816113.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_6115_0816113.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_6115_0816304.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_6115_0816304.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_6740_0816125.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_6740_0816125.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_6740_0816316.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_6740_0816316.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_7520_0816145.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_7520_0816145.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_7520_0816336.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_7520_0816336.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_8221_0816165.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_8221_0816165.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_8221_0816356.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_8221_0816356.ttf",
+      "size_bytes": 12900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_882_060853.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_882_060853.ttf",
+      "size_bytes": 62644,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_896_0816228.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_896_0816228.ttf",
+      "size_bytes": 12896,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ArialMT_896_081637.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ArialMT_896_081637.ttf",
+      "size_bytes": 12892,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Arial_76_06088.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Arial_76_06088.ttf",
+      "size_bytes": 353092,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_1354_060878.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_1354_060878.ttf",
+      "size_bytes": 65664,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_14_04147.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_14_04147.ttf",
+      "size_bytes": 125064,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_15421_04160.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_15421_04160.ttf",
+      "size_bytes": 111448,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_15421_0416654.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_15421_0416654.ttf",
+      "size_bytes": 111452,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_2347_04177.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_2347_04177.ttf",
+      "size_bytes": 125068,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_2365_041715.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_2365_041715.ttf",
+      "size_bytes": 125244,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_2372_041722.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_2372_041722.ttf",
+      "size_bytes": 124984,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_2382_041728.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_2382_041728.ttf",
+      "size_bytes": 125180,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_2394_041736.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_2394_041736.ttf",
+      "size_bytes": 125108,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_2406_041742.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_2406_041742.ttf",
+      "size_bytes": 125268,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_2412_041748.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_2412_041748.ttf",
+      "size_bytes": 125060,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri-Bold_2423_041752.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri-Bold_2423_041752.ttf",
+      "size_bytes": 124952,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_1230_04163.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_1230_04163.ttf",
+      "size_bytes": 131424,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_1230_0416657.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_1230_0416657.ttf",
+      "size_bytes": 131428,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_1347_060877.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_1347_060877.ttf",
+      "size_bytes": 106796,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_144_04143.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_144_04143.ttf",
+      "size_bytes": 147788,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_158_04146.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_158_04146.ttf",
+      "size_bytes": 147788,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_163_04144.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_163_04144.ttf",
+      "size_bytes": 147876,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2328_04173.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2328_04173.ttf",
+      "size_bytes": 147792,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2331_04174.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2331_04174.ttf",
+      "size_bytes": 147880,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2335_04176.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2335_04176.ttf",
+      "size_bytes": 147792,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2346_04179.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2346_04179.ttf",
+      "size_bytes": 148220,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2362_041713.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2362_041713.ttf",
+      "size_bytes": 148260,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2374_041720.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2374_041720.ttf",
+      "size_bytes": 148240,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2381_041726.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2381_041726.ttf",
+      "size_bytes": 148208,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2392_041734.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2392_041734.ttf",
+      "size_bytes": 148248,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2402_041740.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2402_041740.ttf",
+      "size_bytes": 148232,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2410_041746.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2410_041746.ttf",
+      "size_bytes": 148244,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_2428_041755.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_2428_041755.ttf",
+      "size_bytes": 147872,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_30_04149.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_30_04149.ttf",
+      "size_bytes": 148212,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_331_060823.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_331_060823.ttf",
+      "size_bytes": 84904,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Calibri_952_060859.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Calibri_952_060859.ttf",
+      "size_bytes": 76268,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/CambriaMath_1111_060860.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/CambriaMath_1111_060860.ttf",
+      "size_bytes": 273688,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/CambriaMath_170_060816.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/CambriaMath_170_060816.ttf",
+      "size_bytes": 74752,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/CambriaMath_2390_041733.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/CambriaMath_2390_041733.ttf",
+      "size_bytes": 73608,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/CambriaMath_281_060819.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/CambriaMath_281_060819.ttf",
+      "size_bytes": 273688,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/CambriaMath_551_060828.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/CambriaMath_551_060828.ttf",
+      "size_bytes": 273688,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/CambriaMath_8964_0816179.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/CambriaMath_8964_0816179.ttf",
+      "size_bytes": 40088,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/CambriaMath_8964_0816370.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/CambriaMath_8964_0816370.ttf",
+      "size_bytes": 40088,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/CambriaMath_917_060856.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/CambriaMath_917_060856.ttf",
+      "size_bytes": 273688,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Cambria_924_060857.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Cambria_924_060857.ttf",
+      "size_bytes": 66520,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-BoldItali_8257_0816167.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-BoldItali_8257_0816167.ttf",
+      "size_bytes": 14832,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-BoldItali_8257_0816358.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-BoldItali_8257_0816358.ttf",
+      "size_bytes": 14832,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_1926_0816233.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_1926_0816233.ttf",
+      "size_bytes": 31828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_1926_081642.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_1926_081642.ttf",
+      "size_bytes": 31824,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_218_081616.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_218_081616.ttf",
+      "size_bytes": 31736,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_218_0816207.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_218_0816207.ttf",
+      "size_bytes": 31740,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_2715_0816244.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_2715_0816244.ttf",
+      "size_bytes": 31768,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_2715_081653.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_2715_081653.ttf",
+      "size_bytes": 31764,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_4027_0816266.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_4027_0816266.ttf",
+      "size_bytes": 31844,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_4027_081675.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_4027_081675.ttf",
+      "size_bytes": 31840,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_434_0816217.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_434_0816217.ttf",
+      "size_bytes": 31856,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_434_081626.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_434_081626.ttf",
+      "size_bytes": 31852,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_4948_0816279.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_4948_0816279.ttf",
+      "size_bytes": 31852,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_4948_081688.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_4948_081688.ttf",
+      "size_bytes": 31848,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_5512_0816290.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_5512_0816290.ttf",
+      "size_bytes": 31808,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_5512_081699.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_5512_081699.ttf",
+      "size_bytes": 31804,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_6116_0816114.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_6116_0816114.ttf",
+      "size_bytes": 31776,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_6116_0816305.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_6116_0816305.ttf",
+      "size_bytes": 31776,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_6727_0816123.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_6727_0816123.ttf",
+      "size_bytes": 31856,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_6727_0816314.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_6727_0816314.ttf",
+      "size_bytes": 31856,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_7142_0816134.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_7142_0816134.ttf",
+      "size_bytes": 31864,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_7142_0816325.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_7142_0816325.ttf",
+      "size_bytes": 31864,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_7495_0816143.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_7495_0816143.ttf",
+      "size_bytes": 31812,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_7495_0816334.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_7495_0816334.ttf",
+      "size_bytes": 31812,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_7870_0816150.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_7870_0816150.ttf",
+      "size_bytes": 31888,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_7870_0816341.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_7870_0816341.ttf",
+      "size_bytes": 31888,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_8220_0816163.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_8220_0816163.ttf",
+      "size_bytes": 31848,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_8220_0816354.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_8220_0816354.ttf",
+      "size_bytes": 31848,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_858_0816222.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_858_0816222.ttf",
+      "size_bytes": 31844,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_858_081631.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_858_081631.ttf",
+      "size_bytes": 31840,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_8910_0816177.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_8910_0816177.ttf",
+      "size_bytes": 31832,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_8910_0816368.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_8910_0816368.ttf",
+      "size_bytes": 31832,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Bold_9475_0816189.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Bold_9475_0816189.ttf",
+      "size_bytes": 31848,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_1951_0816240.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_1951_0816240.ttf",
+      "size_bytes": 32364,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_1951_081649.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_1951_081649.ttf",
+      "size_bytes": 32364,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_219_081618.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_219_081618.ttf",
+      "size_bytes": 32320,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_219_0816209.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_219_0816209.ttf",
+      "size_bytes": 32324,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_2729_0816249.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_2729_0816249.ttf",
+      "size_bytes": 32412,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_2729_081658.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_2729_081658.ttf",
+      "size_bytes": 32412,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_4044_0816268.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_4044_0816268.ttf",
+      "size_bytes": 32388,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_4044_081677.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_4044_081677.ttf",
+      "size_bytes": 32388,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_474_0816218.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_474_0816218.ttf",
+      "size_bytes": 32324,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_474_081627.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_474_081627.ttf",
+      "size_bytes": 32320,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_5075_0816282.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_5075_0816282.ttf",
+      "size_bytes": 32296,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_5075_081691.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_5075_081691.ttf",
+      "size_bytes": 32296,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_5513_0816289.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_5513_0816289.ttf",
+      "size_bytes": 32436,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_5513_081698.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_5513_081698.ttf",
+      "size_bytes": 32436,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_6110_0816112.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_6110_0816112.ttf",
+      "size_bytes": 32384,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_6110_0816303.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_6110_0816303.ttf",
+      "size_bytes": 32384,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_6753_0816126.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_6753_0816126.ttf",
+      "size_bytes": 32212,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_6753_0816317.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_6753_0816317.ttf",
+      "size_bytes": 32212,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_7145_0816135.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_7145_0816135.ttf",
+      "size_bytes": 32212,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_7145_0816326.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_7145_0816326.ttf",
+      "size_bytes": 32212,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_7883_0816154.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_7883_0816154.ttf",
+      "size_bytes": 32448,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_7883_0816345.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_7883_0816345.ttf",
+      "size_bytes": 32448,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_8256_0816166.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_8256_0816166.ttf",
+      "size_bytes": 32428,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_8256_0816357.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_8256_0816357.ttf",
+      "size_bytes": 32428,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_8929_0816178.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_8929_0816178.ttf",
+      "size_bytes": 32440,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_8929_0816369.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_8929_0816369.ttf",
+      "size_bytes": 32440,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_933_0816230.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_933_0816230.ttf",
+      "size_bytes": 32332,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_933_081639.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_933_081639.ttf",
+      "size_bytes": 32328,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas-Italic_9484_0816190.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas-Italic_9484_0816190.ttf",
+      "size_bytes": 32380,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_1924_0816237.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_1924_0816237.ttf",
+      "size_bytes": 49896,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_1924_081646.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_1924_081646.ttf",
+      "size_bytes": 49896,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_217_081617.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_217_081617.ttf",
+      "size_bytes": 49892,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_217_0816208.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_217_0816208.ttf",
+      "size_bytes": 49896,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_2714_0816245.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_2714_0816245.ttf",
+      "size_bytes": 49844,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_2714_081654.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_2714_081654.ttf",
+      "size_bytes": 49844,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_3727_0816258.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_3727_0816258.ttf",
+      "size_bytes": 49900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_3727_081667.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_3727_081667.ttf",
+      "size_bytes": 49900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_4007_0816263.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_4007_0816263.ttf",
+      "size_bytes": 49900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_4007_081672.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_4007_081672.ttf",
+      "size_bytes": 49900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_414_081621.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_414_081621.ttf",
+      "size_bytes": 49848,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_414_0816212.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_414_0816212.ttf",
+      "size_bytes": 49852,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_4935_0816276.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_4935_0816276.ttf",
+      "size_bytes": 49860,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_4935_081685.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_4935_081685.ttf",
+      "size_bytes": 49860,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_5504_0816287.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_5504_0816287.ttf",
+      "size_bytes": 49836,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_5504_081696.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_5504_081696.ttf",
+      "size_bytes": 49836,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_6093_0816106.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_6093_0816106.ttf",
+      "size_bytes": 49828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_6093_0816297.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_6093_0816297.ttf",
+      "size_bytes": 49828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_6716_0816120.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_6716_0816120.ttf",
+      "size_bytes": 49828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_6716_0816311.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_6716_0816311.ttf",
+      "size_bytes": 49828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_7128_0816129.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_7128_0816129.ttf",
+      "size_bytes": 49900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_7128_0816320.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_7128_0816320.ttf",
+      "size_bytes": 49900,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_7478_0816141.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_7478_0816141.ttf",
+      "size_bytes": 49936,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_7478_0816332.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_7478_0816332.ttf",
+      "size_bytes": 49936,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_7869_0816147.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_7869_0816147.ttf",
+      "size_bytes": 49888,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_7869_0816338.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_7869_0816338.ttf",
+      "size_bytes": 49888,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_8219_0816164.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_8219_0816164.ttf",
+      "size_bytes": 49856,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_8219_0816355.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_8219_0816355.ttf",
+      "size_bytes": 49856,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_857_0816219.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_857_0816219.ttf",
+      "size_bytes": 49828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_857_081628.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_857_081628.ttf",
+      "size_bytes": 49824,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_8894_0816174.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_8894_0816174.ttf",
+      "size_bytes": 49828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_8894_0816365.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_8894_0816365.ttf",
+      "size_bytes": 49828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_9451_0816186.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_9451_0816186.ttf",
+      "size_bytes": 49828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Consolas_9451_0816377.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Consolas_9451_0816377.ttf",
+      "size_bytes": 49828,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/DecoTypeNaskhSpecial_24_06083.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/DecoTypeNaskhSpecial_24_06083.ttf",
+      "size_bytes": 21036,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/DiwaniBent_33_06082.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/DiwaniBent_33_06082.ttf",
+      "size_bytes": 7936,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/GEDinarTwo-Medium_15424_04161.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/GEDinarTwo-Medium_15424_04161.otf",
+      "size_bytes": 2316,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/GEDinarTwo-Medium_15424_0416655.otf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/GEDinarTwo-Medium_15424_0416655.otf",
+      "size_bytes": 2392,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/MS-Gothic_814_060848.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/MS-Gothic_814_060848.ttf",
+      "size_bytes": 139768,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/MS_Mincho_846_060849.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/MS_Mincho_846_060849.ttf",
+      "size_bytes": 125652,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/NirmalaUI_838_060843.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/NirmalaUI_838_060843.ttf",
+      "size_bytes": 40724,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla-Bold_1166_060868.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla-Bold_1166_060868.ttf",
+      "size_bytes": 50964,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla-Bold_59_06084.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla-Bold_59_06084.ttf",
+      "size_bytes": 68440,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla-Bold_780_060837.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla-Bold_780_060837.ttf",
+      "size_bytes": 51452,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla-Bold_806_060850.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla-Bold_806_060850.ttf",
+      "size_bytes": 55248,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla_1101_060862.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla_1101_060862.ttf",
+      "size_bytes": 83372,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla_291_060817.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla_291_060817.ttf",
+      "size_bytes": 83892,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla_507_060827.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla_507_060827.ttf",
+      "size_bytes": 77804,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla_535_060830.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla_535_060830.ttf",
+      "size_bytes": 86640,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla_826_060846.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla_826_060846.ttf",
+      "size_bytes": 85208,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla_82_06089.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla_82_06089.ttf",
+      "size_bytes": 76024,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SakkalMajalla_874_060854.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SakkalMajalla_874_060854.ttf",
+      "size_bytes": 23428,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SegoeUISymbol_1540_0416271.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SegoeUISymbol_1540_0416271.ttf",
+      "size_bytes": 82248,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SegoeUISymbol_1540_0416925.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SegoeUISymbol_1540_0416925.ttf",
+      "size_bytes": 82248,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SegoeUISymbol_4097_0816269.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SegoeUISymbol_4097_0816269.ttf",
+      "size_bytes": 17348,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/SegoeUISymbol_4097_081678.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/SegoeUISymbol_4097_081678.ttf",
+      "size_bytes": 17344,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Tajawal-Black_47_06085.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Tajawal-Black_47_06085.ttf",
+      "size_bytes": 7544,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Tajawal-Black_55_06086.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Tajawal-Black_55_06086.ttf",
+      "size_bytes": 4304,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TimesNewRomanPS-Bold_892_060851.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TimesNewRomanPS-Bold_892_060851.ttf",
+      "size_bytes": 42104,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TimesNewRomanPS-I_1865_04161241.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TimesNewRomanPS-I_1865_04161241.ttf",
+      "size_bytes": 37496,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TimesNewRomanPS-It_1865_0416587.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TimesNewRomanPS-It_1865_0416587.ttf",
+      "size_bytes": 37496,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TimesNewRomanPSMT_1410_060879.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TimesNewRomanPSMT_1410_060879.ttf",
+      "size_bytes": 45332,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TimesNewRomanPSMT_1743_04161120.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TimesNewRomanPSMT_1743_04161120.ttf",
+      "size_bytes": 54556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TimesNewRomanPSMT_1743_0416466.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TimesNewRomanPSMT_1743_0416466.ttf",
+      "size_bytes": 54556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TimesNewRomanPSMT_4208_0816271.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TimesNewRomanPSMT_4208_0816271.ttf",
+      "size_bytes": 30116,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TimesNewRomanPSMT_4208_081680.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TimesNewRomanPSMT_4208_081680.ttf",
+      "size_bytes": 30112,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TimesNewRomanPSMT_858_060842.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TimesNewRomanPSMT_858_060842.ttf",
+      "size_bytes": 45312,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1255_0416662.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1255_0416662.ttf",
+      "size_bytes": 36536,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1255_04168.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1255_04168.ttf",
+      "size_bytes": 36520,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1347_0416730.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1347_0416730.ttf",
+      "size_bytes": 36536,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1347_041676.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1347_041676.ttf",
+      "size_bytes": 36520,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1469_0416198.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1469_0416198.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1469_0416852.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1469_0416852.ttf",
+      "size_bytes": 36536,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1508_0416239.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1508_0416239.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1508_0416893.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1508_0416893.ttf",
+      "size_bytes": 36536,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1569_0416296.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1569_0416296.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1569_0416950.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1569_0416950.ttf",
+      "size_bytes": 36536,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1601_0416327.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1601_0416327.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1601_0416981.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1601_0416981.ttf",
+      "size_bytes": 36536,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1645_04161025.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1645_04161025.ttf",
+      "size_bytes": 36540,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1645_0416371.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1645_0416371.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1677_04161056.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1677_04161056.ttf",
+      "size_bytes": 36540,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1677_0416402.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1677_0416402.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1712_04161091.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1712_04161091.ttf",
+      "size_bytes": 36540,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1712_0416437.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1712_0416437.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1776_04161156.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1776_04161156.ttf",
+      "size_bytes": 36540,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1776_0416502.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1776_0416502.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1815_04161193.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1815_04161193.ttf",
+      "size_bytes": 36540,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1815_0416539.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1815_0416539.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1859_04161239.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1859_04161239.ttf",
+      "size_bytes": 36540,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1859_0416585.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1859_0416585.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1919_04161299.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1919_04161299.ttf",
+      "size_bytes": 36540,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/TrajanPro-Bold_1919_0416645.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/TrajanPro-Bold_1919_0416645.ttf",
+      "size_bytes": 36524,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Wingdings-Regular_1219_060871.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Wingdings-Regular_1219_060871.ttf",
+      "size_bytes": 15068,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Wingdings-Regular_124_060814.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Wingdings-Regular_124_060814.ttf",
+      "size_bytes": 6120,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Wingdings-Regular_1327_041651.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Wingdings-Regular_1327_041651.ttf",
+      "size_bytes": 6332,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Wingdings-Regular_1327_0416705.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Wingdings-Regular_1327_0416705.ttf",
+      "size_bytes": 6336,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Wingdings-Regular_1393_0416123.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Wingdings-Regular_1393_0416123.ttf",
+      "size_bytes": 6616,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Wingdings-Regular_1393_0416777.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Wingdings-Regular_1393_0416777.ttf",
+      "size_bytes": 6616,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Wingdings-Regular_1541_0416266.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Wingdings-Regular_1541_0416266.ttf",
+      "size_bytes": 6336,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Wingdings-Regular_1541_0416920.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Wingdings-Regular_1541_0416920.ttf",
+      "size_bytes": 6336,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/Wingdings-Regular_773_060841.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/Wingdings-Regular_773_060841.ttf",
+      "size_bytes": 15064,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ahronbd.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ahronbd.ttf",
+      "size_bytes": 40044,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/AUTHORS",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/AUTHORS",
+      "size_bytes": 842,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/BUGS",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/BUGS",
+      "size_bytes": 60,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/LICENSE",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/LICENSE",
+      "size_bytes": 8816,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/NEWS",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/NEWS",
+      "size_bytes": 77009,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/README.md",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/README.md",
+      "size_bytes": 2556,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/fontconfig/20-unhint-small-dejavu-sans-mono.conf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/fontconfig/20-unhint-small-dejavu-sans-mono.conf",
+      "size_bytes": 866,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/fontconfig/20-unhint-small-dejavu-sans.conf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/fontconfig/20-unhint-small-dejavu-sans.conf",
+      "size_bytes": 856,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/fontconfig/20-unhint-small-dejavu-serif.conf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/fontconfig/20-unhint-small-dejavu-serif.conf",
+      "size_bytes": 858,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/fontconfig/57-dejavu-sans-mono.conf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/fontconfig/57-dejavu-sans-mono.conf",
+      "size_bytes": 1509,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/fontconfig/57-dejavu-sans.conf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/fontconfig/57-dejavu-sans.conf",
+      "size_bytes": 2011,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/fontconfig/57-dejavu-serif.conf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/fontconfig/57-dejavu-serif.conf",
+      "size_bytes": 1649,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/langcover.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/langcover.txt",
+      "size_bytes": 26001,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/status.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/status.txt",
+      "size_bytes": 1544005,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuMathTeXGyre.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuMathTeXGyre.ttf",
+      "size_bytes": 577708,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans-Bold.ttf",
+      "size_bytes": 705684,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans-BoldOblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans-BoldOblique.ttf",
+      "size_bytes": 643292,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans-ExtraLight.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans-ExtraLight.ttf",
+      "size_bytes": 355380,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans-Oblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans-Oblique.ttf",
+      "size_bytes": 635416,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSans.ttf",
+      "size_bytes": 757076,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansCondensed-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansCondensed-Bold.ttf",
+      "size_bytes": 665028,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansCondensed-BoldOblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansCondensed-BoldOblique.ttf",
+      "size_bytes": 611836,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansCondensed-Oblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansCondensed-Oblique.ttf",
+      "size_bytes": 599292,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansCondensed.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansCondensed.ttf",
+      "size_bytes": 680264,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansMono-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansMono-Bold.ttf",
+      "size_bytes": 331992,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansMono-BoldOblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansMono-BoldOblique.ttf",
+      "size_bytes": 253580,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansMono-Oblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansMono-Oblique.ttf",
+      "size_bytes": 251932,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansMono.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSansMono.ttf",
+      "size_bytes": 340712,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerif-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerif-Bold.ttf",
+      "size_bytes": 356088,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerif-BoldItalic.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerif-BoldItalic.ttf",
+      "size_bytes": 347460,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerif-Italic.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerif-Italic.ttf",
+      "size_bytes": 345996,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerif.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerif.ttf",
+      "size_bytes": 380132,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerifCondensed-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerifCondensed-Bold.ttf",
+      "size_bytes": 331244,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerifCondensed-BoldItalic.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerifCondensed-BoldItalic.ttf",
+      "size_bytes": 346508,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerifCondensed-Italic.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerifCondensed-Italic.ttf",
+      "size_bytes": 345324,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerifCondensed.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/ttf/DejaVuSerifCondensed.ttf",
+      "size_bytes": 346664,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/dejavu-fonts-ttf-2.37/unicover.txt",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/dejavu-fonts-ttf-2.37/unicover.txt",
+      "size_bytes": 29009,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuMathTeXGyre.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuMathTeXGyre.ttf",
+      "size_bytes": 577708,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSans-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSans-Bold.ttf",
+      "size_bytes": 705684,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSans-BoldOblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSans-BoldOblique.ttf",
+      "size_bytes": 643292,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSans-ExtraLight.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSans-ExtraLight.ttf",
+      "size_bytes": 355380,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSans-Oblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSans-Oblique.ttf",
+      "size_bytes": 635416,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSans.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSans.ttf",
+      "size_bytes": 757076,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSansCondensed-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSansCondensed-Bold.ttf",
+      "size_bytes": 665028,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSansCondensed-BoldOblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSansCondensed-BoldOblique.ttf",
+      "size_bytes": 611836,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSansCondensed-Oblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSansCondensed-Oblique.ttf",
+      "size_bytes": 599292,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSansCondensed.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSansCondensed.ttf",
+      "size_bytes": 680264,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSansMono-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSansMono-Bold.ttf",
+      "size_bytes": 331992,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSansMono-BoldOblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSansMono-BoldOblique.ttf",
+      "size_bytes": 253580,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSansMono-Oblique.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSansMono-Oblique.ttf",
+      "size_bytes": 251932,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSansMono.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSansMono.ttf",
+      "size_bytes": 340712,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSerif-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSerif-Bold.ttf",
+      "size_bytes": 356088,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSerif-BoldItalic.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSerif-BoldItalic.ttf",
+      "size_bytes": 347460,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSerif-Italic.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSerif-Italic.ttf",
+      "size_bytes": 345996,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSerif.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSerif.ttf",
+      "size_bytes": 380132,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSerifCondensed-Bold.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSerifCondensed-Bold.ttf",
+      "size_bytes": 331244,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSerifCondensed-BoldItalic.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSerifCondensed-BoldItalic.ttf",
+      "size_bytes": 346508,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSerifCondensed-Italic.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSerifCondensed-Italic.ttf",
+      "size_bytes": 345324,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    },
+    {
+      "source": "/run/media/xorthomson/My Passport/sorted2/Fonts/ttf/DejaVuSerifCondensed.ttf",
+      "destination": "/run/media/xorthomson/My Passport/sorted/Fonts/ttf/DejaVuSerifCondensed.ttf",
+      "size_bytes": 346664,
+      "sha256": "",
+      "action": "MOVE_UNIQUE",
+      "note": ""
+    }
+  ],
+  "log_path": "/run/media/xorthomson/My Passport/merge_log_20261203_033347_EXEC.csv",
+  "json_path": "",
+  "html_path": ""
+}
