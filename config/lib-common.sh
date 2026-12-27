@@ -64,8 +64,10 @@ setup_auth() {
                 local clean_url
                 clean_url="$(printf '%s' "$remote_url" | sed -E 's#^https://[^/@]+@#https://#')"
                 git -C "$repo_path" remote set-url origin "$clean_url" 2>/dev/null
+                # Persist constant shell code; credential values remain runtime data.
+                export GITHUB_USERNAME GITHUB_TOKEN
                 git -C "$repo_path" config credential.helper \
-                    "!f() { echo username=${GITHUB_USERNAME}; echo \"password=\$GITHUB_TOKEN\"; }; f" 2>/dev/null
+                    '!f() { case "$1" in get) printf "username=%s\n" "$GITHUB_USERNAME"; printf "password=%s\n" "$GITHUB_TOKEN";; esac; }; f' 2>/dev/null
             fi ;;
         ssh) return 0 ;;
         store) git -C "$repo_path" config credential.helper store 2>/dev/null ;;
