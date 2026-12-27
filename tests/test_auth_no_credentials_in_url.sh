@@ -28,7 +28,7 @@ if grep -Fq "$MALICIOUS_USERNAME" "$TMP/repo/.git/config"; then
   echo "FAIL username interpolated into persisted credential helper"
   exit 1
 fi
-credentials="$(printf 'protocol=https\\nhost=github.com\\n\\n' | \
+credentials="$(printf 'protocol=https\nhost=github.com\n\n' | \
   GITHUB_USERNAME="$MALICIOUS_USERNAME" GITHUB_TOKEN="dummy-token-for-test" \
   git -C "$TMP/repo" credential fill 2>"$TMP/helper.stderr")"
 grep -Fqx "username=$MALICIOUS_USERNAME" <<<"$credentials" || {
