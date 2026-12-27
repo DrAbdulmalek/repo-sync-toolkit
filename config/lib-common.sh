@@ -57,9 +57,17 @@ setup_auth() {
     if [[ "$remote_url" != *"github.com"* ]]; then return 0; fi
     case "$AUTH_METHOD" in
         token)
+            # لا يُكتب التوكن في عنوان remote أبداً (يبقى في .git/config
+            # ويظهر في مخرجات git). بدلاً منه credential helper يقرأ
+            # التوكن من البيئة وقت التشغيل فقط.
             if [[ -n "$GITHUB_TOKEN" && -n "$GITHUB_USERNAME" ]]; then
-                local token_url="https://${GITHUB_USERNAME}:${GITHUB_TOKEN}@github.com/${remote_url#https://github.com/}"
-                git -C "$repo_path" remote set-url origin "$token_url" 2>/dev/null
+                local clean_url
+                clean_url="$(printf '%s' "$remote_url" | sed -E 's#^https://[^/@]+@#https://#')"
+                git -C "$repo_path" remote set-url origin "$clean_url" 2>/dev/null
+                # Persist constant shell code; credential values remain runtime data.
+                export GITHUB_USERNAME GITHUB_TOKEN
+                git -C "$repo_path" config credential.helper \
+                    '!f() { case "$1" in get) printf "username=%s\n" "$GITHUB_USERNAME"; printf "password=%s\n" "$GITHUB_TOKEN";; esac; }; f' 2>/dev/null
             fi ;;
         ssh) return 0 ;;
         store) git -C "$repo_path" config credential.helper store 2>/dev/null ;;
@@ -67,14 +75,14 @@ setup_auth() {
 }
 
 cleanup_auth() {
+    # يجرّد أي بيانات اعتماد من عنوان origin بصيغتيها:
+    # https://user:token@github.com/... و https://token@github.com/...
     local repo_path="$1"
-    if [[ "$AUTH_METHOD" == "token" && -n "$GITHUB_USERNAME" ]]; then
-        local current_url
-        current_url="$(git -C "$repo_path" remote get-url origin 2>/dev/null)"
-        if [[ "$current_url" == *"${GITHUB_USERNAME}:"*@github.com/* ]]; then
-            local clean_url="${current_url#https://}"; clean_url="https://${clean_url#*@}"
-            git -C "$repo_path" remote set-url origin "$clean_url" 2>/dev/null
-        fi
+    local current_url
+    current_url="$(git -C "$repo_path" remote get-url origin 2>/dev/null)"
+    if [[ "$current_url" =~ ^https://[^/@]+@github\.com/ ]]; then
+        local clean_url="${current_url#https://}"; clean_url="https://${clean_url#*@}"
+        git -C "$repo_path" remote set-url origin "$clean_url" 2>/dev/null
     fi
 }
 
