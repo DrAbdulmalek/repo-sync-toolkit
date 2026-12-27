@@ -20,4 +20,14 @@ for bad in "https://tester:dummy-token-for-test@github.com/tester/repo.git" \
   url="$(git -C "$TMP/repo" remote get-url origin)"
   [[ "$url" == "https://github.com/tester/repo.git" ]] || { echo "FAIL cleanup_auth: $url"; exit 1; }
 done
-echo "OK: no credentials in remote URL (both forms stripped, token not persisted)"
+# The persisted helper must not contain username data or execute shell metacharacters.
+MALICIOUS_USERNAME='tester; printf INJECTED >&2; #'
+export GITHUB_USERNAME="$MALICIOUS_USERNAME"
+if grep -Fq "$MALICIOUS_USERNAME" "$TMP/repo/.git/config"; then
+  echo "FAIL username interpolated into persisted credential helper"; exit 1
+fi
+credentials="$(printf 'protocol=https\nhost=github.com\n\n' | git -C "$TMP/repo" credential fill 2>"$TMP/helper.stderr")"
+grep -Fqx "username=$MALICIOUS_USERNAME" <<<"$credentials" || { echo "FAIL username not returned literally"; exit 1; }
+grep -Fqx "password=dummy-token-for-test" <<<"$credentials" || { echo "FAIL token not returned from environment"; exit 1; }
+if grep -q "INJECTED" "$TMP/helper.stderr"; then echo "FAIL username executed as shell"; exit 1; fi
+echo "OK: no credentials in remote URL; static helper; shell-metacharacter username remains data"
