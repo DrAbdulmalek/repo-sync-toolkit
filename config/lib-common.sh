@@ -20,6 +20,8 @@ if [[ -f "$SETTINGS_FILE" ]]; then
 fi
 GITHUB_TOKEN="${GITHUB_TOKEN:-}"
 GITHUB_USERNAME="${GITHUB_USERNAME:-DrAbdulmalek}"
+# The static Git credential helper reads these values in its child process.
+export GITHUB_TOKEN GITHUB_USERNAME
 AUTH_METHOD="${AUTH_METHOD:-token}"
 PULL_REBASE="${PULL_REBASE:-true}"
 AUTO_COMMIT_MSG="${AUTO_COMMIT_MSG:-"sync: auto-sync %r [%d %t]"}"
